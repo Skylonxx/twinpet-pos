@@ -1,5 +1,10 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-29 — UAT relocation retry BLOCKED: handle inspection unavailable
+
+Prior named processes no longer found by command-line search, but no reliable handle inspection available (openfiles local tracking disabled, Handle absent). No move, copy, repair, deletion or reclaimed space; source size still unmeasured. C 3.56 GiB, D 930.14 GiB, two registered UAT worktrees unchanged per report. Proposed bounded remedy: Microsoft Sysinternals portable Handle for read-only targeted inspection, no handle closure, system tracking change or Guardian work. Tool acquisition/use scope pending Owner decision; do not blindly rerun unchanged preflight. Original move authorization and all deletion/custody checks unchanged. N-003 review pending, M1 NOT_PASS.
+
+
 ## 2026-11-29 — UAT relocation BLOCKED by active workspace use
 
 Codex report TPOS-UAT-RELOCATE-001: BLOCKED before copying or repair; UAT executable, log tail and editor were using source. No process killed, no destination created, no deletion or reclaimed space. C free 3.55 GiB, D free 930.14 GiB (preflight only). Two linked UAT worktrees confirmed. Source size not measured. Next action: Owner closes all source users and reruns the SAME approved packet with fresh preflight; retain initial report using timestamped report suffix. No new prompt/Guardian or broadened approval. N-003 review still pending; M1 NOT_PASS and normal C >=10 GiB gate unchanged.
