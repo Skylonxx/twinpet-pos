@@ -1,5 +1,12 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-29 — CURRENT: Owner-approved UAT storage relocation (one bounded housekeeping packet)
+
+Owner authorized moving the historical TPOS023-UAT workspace from C: to a new D: location under Twinpet-POS to reclaim space. TPOS-UAT-RELOCATE-001 is now the active housekeeping packet; Codex CLI checks actual size, copies all contents and verifies byte/metadata fidelity, repairs only the affected linked-worktree path metadata, confirms repository/worktree identity and then removes only the verified redundant C: original. Stop on unsafe links, active users, custody mismatch, unsupported Git layout, insufficient space or unverified copy. No blanket cleanup, source edits, commit/merge, build/test, live data or Guardian authorization. Prompt TPOS-UAT-RELOCATE-001-CODEX-PROMPT.md; result pending Windows execution. Latest historical C free 3.558 GiB, actual reclaimed amount UNKNOWN; C >=10 GiB normal-build gate unchanged. No main/source or N-003 candidate relocation. Guardian HOLD; normal-build Guardian policy UNDETERMINED.
+
+N-003 delivered, independent source review remains pending separate Owner approval; F-01/F-02 OPEN, M1 NOT_PASS, MP1.3/MP2/MP3 locked. Formal workflow gate unchanged. Prior notes retained as history. After the relocation report, reconcile planning and Todoist and return to product critical path. No runtime approval inferred.
+ 
+
 ## 2026-11-29 — CURRENT: N-003 source delivered; independent review pending
 
 Claude N-003 report received: SOURCE_READY_FOR_INDEPENDENT_REVIEW (implementer verdict only). Candidate changes reported limited to durable_kv.rs and epoch_floor.rs; original main baseline f034301 unchanged per report. Pre-edit recovery bytes independently decoded from report and matched both original pins. Full candidate diff vs baseline +1016/-134; N-003 increment +926/-145. Reported mechanisms: positive absence classification, in-process manifest lock and exclusive creation, floor/privileged-auth error propagation. Policy A/RISK-008, Offline First and Gate-OFF retained. Tests authored/planned, all NOT_RUN; compile NOT_VERIFIED. Independent source verdict pending; do not close F-01/F-02 or M1.
