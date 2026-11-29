@@ -1,5 +1,10 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-29 — UAT relocation BLOCKED by active workspace use
+
+Codex report TPOS-UAT-RELOCATE-001: BLOCKED before copying or repair; UAT executable, log tail and editor were using source. No process killed, no destination created, no deletion or reclaimed space. C free 3.55 GiB, D free 930.14 GiB (preflight only). Two linked UAT worktrees confirmed. Source size not measured. Next action: Owner closes all source users and reruns the SAME approved packet with fresh preflight; retain initial report using timestamped report suffix. No new prompt/Guardian or broadened approval. N-003 review still pending; M1 NOT_PASS and normal C >=10 GiB gate unchanged.
+
+
 ## 2026-11-29 — CURRENT: Owner-approved UAT storage relocation (one bounded housekeeping packet)
 
 Owner authorized moving the historical TPOS023-UAT workspace from C: to a new D: location under Twinpet-POS to reclaim space. TPOS-UAT-RELOCATE-001 is now the active housekeeping packet; Codex CLI checks actual size, copies all contents and verifies byte/metadata fidelity, repairs only the affected linked-worktree path metadata, confirms repository/worktree identity and then removes only the verified redundant C: original. Stop on unsafe links, active users, custody mismatch, unsupported Git layout, insufficient space or unverified copy. No blanket cleanup, source edits, commit/merge, build/test, live data or Guardian authorization. Prompt TPOS-UAT-RELOCATE-001-CODEX-PROMPT.md; result pending Windows execution. Latest historical C free 3.558 GiB, actual reclaimed amount UNKNOWN; C >=10 GiB normal-build gate unchanged. No main/source or N-003 candidate relocation. Guardian HOLD; normal-build Guardian policy UNDETERMINED.
