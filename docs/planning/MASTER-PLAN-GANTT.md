@@ -1,5 +1,14 @@
 # Twinpet POS — Master Plan Dependencies (MP0 DRAFT)
 
+## 2026-11-29 — CURRENT: N-003 source delivered; independent review pending
+
+Claude N-003 report received: SOURCE_READY_FOR_INDEPENDENT_REVIEW (implementer verdict only). Candidate changes reported limited to durable_kv.rs and epoch_floor.rs; original main baseline f034301 unchanged per report. Pre-edit recovery bytes independently decoded from report and matched both original pins. Full candidate diff vs baseline +1016/-134; N-003 increment +926/-145. Reported mechanisms: positive absence classification, in-process manifest lock and exclusive creation, floor/privileged-auth error propagation. Policy A/RISK-008, Offline First and Gate-OFF retained. Tests authored/planned, all NOT_RUN; compile NOT_VERIFIED. Independent source verdict pending; do not close F-01/F-02 or M1.
+
+**Next proposed Owner decision (NOT APPROVED):** one focused read-only Codex review of final two-file candidate diff, old findings A/B/C, actual startup/writer call paths and lock lifetime, exclusive-create and error propagation, regression/fixture coverage, and interrupted-first-migration availability. Assess ordinary concurrency limits (same Windows logon session only; cross-session/external mutation not established), Windows ACL/reparse/exclusive-create semantics as unverified until target testing. Separate material source blockers from runtime evidence and already accepted residual risk. One report, one decision; no Guardian work, no source edits or build/test/install/network/merge/commit authorization.
+
+NORMAL_BUILD_READINESS=BLOCKED: latest Claude point-in-time C free 3.558 GiB (prior Recovery 5.556), normal minimum 10 GiB plus measured headroom; dependencies/dist and compiler/SDK unverified. Normal-build Guardian policy UNDETERMINED; Guardian HOLD/STOP_LOOP active. M1 NOT_PASS; MP1.3/MP2/MP3 LOCKED; main workflow authority unchanged, formal phase pending. Earlier next actions below are historical; no new approval inferred. Report retained separately; no raw report/source published.
+
+
 ## 2026-11-29 — CURRENT: N-003 isolated source-only packet Owner approved
 
 Owner explicitly approved TPOS-MP1-CAND-N-003, the bounded N-002 POS remediation recommended in Recovery report. This narrow Owner adjudication authorizes Claude source-only work in the existing isolated candidate (not main), exactly durable_kv.rs and epoch_floor.rs: positive absence, manifest/startup coherence under stated ordinary concurrency, floor/privileged-auth error propagation. Preserve Policy A/RISK-008, Offline First, official Gate-OFF. Verify named baseline pins before edits, retain reversible pre-edit evidence, stop on custody drift, scope/policy conflict or unresolved authority. Deliver one diff and unexecuted disposable-fixture test design, then separate independent Codex review. Prompt: TPOS-MP1-CAND-N-003-SOURCE-ONLY-CLAUDE-PROMPT.md. No implementation result yet.
