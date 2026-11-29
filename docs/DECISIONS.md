@@ -1,5 +1,12 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-11-29 — CURRENT: N-003 isolated source-only packet Owner approved
+
+Owner explicitly approved TPOS-MP1-CAND-N-003, the bounded N-002 POS remediation recommended in Recovery report. This narrow Owner adjudication authorizes Claude source-only work in the existing isolated candidate (not main), exactly durable_kv.rs and epoch_floor.rs: positive absence, manifest/startup coherence under stated ordinary concurrency, floor/privileged-auth error propagation. Preserve Policy A/RISK-008, Offline First, official Gate-OFF. Verify named baseline pins before edits, retain reversible pre-edit evidence, stop on custody drift, scope/policy conflict or unresolved authority. Deliver one diff and unexecuted disposable-fixture test design, then separate independent Codex review. Prompt: TPOS-MP1-CAND-N-003-SOURCE-ONLY-CLAUDE-PROMPT.md. No implementation result yet.
+
+RECOVERY_REVIEW=PARTIAL; NORMAL_BUILD_READINESS=BLOCKED (C 5.556 GiB observed vs >=10 GiB; dependency/dist and compiler/SDK gaps); normal-build Guardian policy UNDETERMINED. Guardian HOLD/STOP_LOOP active; no more Guardian design or retries. M1 NOT_PASS; F-01/F-02 OPEN; MP1.3/MP2/MP3 LOCKED. Main live trio and formal phase reconciliation remain unchanged/pending; no new general phase, Gemini approval, compile/test/runtime, Git source commit, integration, merge or release authority. Prior proposed-next-action text below is historical. This planning update records the explicit Owner decision, not an executed implementation.
+
+
 ## 2026-11-27 — CURRENT RECOVERY RESULT / next Owner decision pending
 
 - RECOVERY_REVIEW=PARTIAL; NORMAL_BUILD_READINESS=BLOCKED. Local main and detached candidate baseline matched f034301; two named N-002 Rust file hashes matched; no tracked main changes, limited custody only. Local planning ref absent, formal live-trio adjudication pending. Remote planning documents are not local workflow authorization.
