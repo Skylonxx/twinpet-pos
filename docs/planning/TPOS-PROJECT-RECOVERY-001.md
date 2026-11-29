@@ -1,5 +1,10 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-29 — UAT relocation PARTIAL: verified comparison, cutover pending
+
+REV-001 reports copy on D: (203338 files, 34908 directories, 4.810 GiB), no copy errors and matching size/timestamp comparison; not full-tree hash proof. Internal links still reference old C workspace. Synthetic link-test command rejected by tool approval; no repair, rename or deletion. Both copies preserved. C free 2.04 GiB, D free 924.69 GiB; C decrease unexplained, no reclaimed space. Owner-approved relocation continues with REV-002, reusing existing copy, necessary link and Git repair only, normal tool approval if required, no bypass or synthetic test. Delete old copy only after destination verified. N-003 review pending; no build/Guardian authorization.
+
+
 ## 2026-11-29 — UAT relocation retry BLOCKED: handle inspection unavailable
 
 Prior named processes no longer found by command-line search, but no reliable handle inspection available (openfiles local tracking disabled, Handle absent). No move, copy, repair, deletion or reclaimed space; source size still unmeasured. C 3.56 GiB, D 930.14 GiB, two registered UAT worktrees unchanged per report. Proposed bounded remedy: Microsoft Sysinternals portable Handle for read-only targeted inspection, no handle closure, system tracking change or Guardian work. Tool acquisition/use scope pending Owner decision; do not blindly rerun unchanged preflight. Original move authorization and all deletion/custody checks unchanged. N-003 review pending, M1 NOT_PASS.
