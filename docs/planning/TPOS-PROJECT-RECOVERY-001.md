@@ -1,5 +1,10 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-30 — CURRENT: UAT relocation COMPLETE; resume N-003 review
+
+REV-004 confirms old source and HOLD absent, D:\Twinpet-POS\TPOS023-UAT present on My Passport F02C88D4. Both linked worktrees remain registered on D, HEAD/branch/status match prior evidence; main unchanged per report. Remaining read-only files and Windows long path handled within HOLD only; no elevation or ACL changes. C free 8,189,923,328 bytes (7.63 GiB), final round reclaimed 4,770,164,736 bytes (4.44 GiB); D free 992,880,824,320 bytes. Relocation COMPLETE; do not repeat or expand cleanup. Normal build remains BLOCKED: C below 10 GiB (shortfall 2,547,494,912 bytes plus measured headroom), dependencies/dist and toolchain still unverified. Return to N-003 independent source review, pending separate Owner approval. No build/test/merge, no Guardian restart. M1 NOT_PASS, formal phase pending, all existing product gates unchanged.
+
+
 ## 2026-11-30 — UAT relocated; old HOLD deletion PARTIAL
 
 REV-003 reports D copy verified by size/time, all seven internal links remapped including three preserved dangling links; two linked worktrees repaired and three nested repositories verified against prior evidence. Main HEAD/status unchanged per report. Original C path absent; partially deleted HOLD remains at C:\Users\Narachat\TPOS023-UAT-HOLD-RELOCATE-20261130-110001, not an intact backup. Deletion stopped on pack-f28cdd17816f8e073e3f6e6bdd33186f797bab3b.rev with WinError 5. C free 3,811,348,480 bytes (~3.55 GiB), net reclaim 266,874,880 bytes in REV-003. REV-004 continues only remaining authorized HOLD deletion, ordinary read-only attribute handling first, no broad ACL changes or approval bypass, no recopy or repeat repair. N-003 review pending; normal build gate >=10 GiB unchanged; Guardian HOLD.
