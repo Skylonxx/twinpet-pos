@@ -1,5 +1,12 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-30 — CURRENT: N-003 independent source review OWNER APPROVED
+
+Owner explicitly approved one bounded read-only Codex independent review of the exact two-file final N-003 candidate. Prompt TPOS-MP1-CAND-N-003-INDEPENDENT-REVIEW-CODEX-PROMPT.md issued; report pending. Review actual A/B/C code, lock scope through domain creation, ordinary concurrency, fail-closed and Policy A behavior, direct regressions and fixture coverage. Distinguish source findings from runtime unknowns and existing availability limitations. One report and one next action; no automatic corrective loop. No source writes, build/test, merge, new architecture or Guardian work authorized. Formal successor phase remains pending; live main workflow authority unchanged.
+
+UAT relocation COMPLETE (REV-004); worktrees now on D, old C source/HOLD absent. Do not repeat relocation. Last reported C free 7.63 GiB, normal build BLOCKED below >=10 GiB and dependency/toolchain verification pending; this does not block read-only review. Guardian HOLD/STOP_LOOP active; normal-build Guardian policy unresolved. Offline First permanent; Gate-OFF, F-01/F-02 OPEN, M1 NOT_PASS and MP1.3/MP2/MP3 locked. Prior notes below are history.
+
+
 ## 2026-11-30 — CURRENT: UAT relocation COMPLETE; resume N-003 review
 
 REV-004 confirms old source and HOLD absent, D:\Twinpet-POS\TPOS023-UAT present on My Passport F02C88D4. Both linked worktrees remain registered on D, HEAD/branch/status match prior evidence; main unchanged per report. Remaining read-only files and Windows long path handled within HOLD only; no elevation or ACL changes. C free 8,189,923,328 bytes (7.63 GiB), final round reclaimed 4,770,164,736 bytes (4.44 GiB); D free 992,880,824,320 bytes. Relocation COMPLETE; do not repeat or expand cleanup. Normal build remains BLOCKED: C below 10 GiB (shortfall 2,547,494,912 bytes plus measured headroom), dependencies/dist and toolchain still unverified. Return to N-003 independent source review, pending separate Owner approval. No build/test/merge, no Guardian restart. M1 NOT_PASS, formal phase pending, all existing product gates unchanged.
