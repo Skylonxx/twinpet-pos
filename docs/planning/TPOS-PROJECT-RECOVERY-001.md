@@ -1,5 +1,10 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-30 — UAT relocation REV-002 PARTIAL: preserve pre-existing dangling links
+
+Existing D copy comparison passed (size/time, junction traversal excluded). Three of seven internal links already have missing targets in both copies under src-tauri/target/t. No repair or cutover attempted; both copies retained. REV-003 corrects the overstrict target-exists condition: preserve and remap the three known dangling links without creating targets or discarding evidence, verify other links, repair actual Git worktree registrations, then delete only verified redundant source under existing Owner move authorization. No tool approval bypass, no recopy or synthetic tests. C free 3,550,224,384 bytes (~3.31 GiB); no reclaimed space. N-003 review and normal build gate unchanged; Guardian HOLD.
+
+
 ## 2026-11-29 — UAT relocation PARTIAL: verified comparison, cutover pending
 
 REV-001 reports copy on D: (203338 files, 34908 directories, 4.810 GiB), no copy errors and matching size/timestamp comparison; not full-tree hash proof. Internal links still reference old C workspace. Synthetic link-test command rejected by tool approval; no repair, rename or deletion. Both copies preserved. C free 2.04 GiB, D free 924.69 GiB; C decrease unexplained, no reclaimed space. Owner-approved relocation continues with REV-002, reusing existing copy, necessary link and Git repair only, normal tool approval if required, no bypass or synthetic test. Delete old copy only after destination verified. N-003 review pending; no build/Guardian authorization.
