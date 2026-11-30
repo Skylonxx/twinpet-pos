@@ -1,5 +1,10 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-11-30 — UAT relocated; old HOLD deletion PARTIAL
+
+REV-003 reports D copy verified by size/time, all seven internal links remapped including three preserved dangling links; two linked worktrees repaired and three nested repositories verified against prior evidence. Main HEAD/status unchanged per report. Original C path absent; partially deleted HOLD remains at C:\Users\Narachat\TPOS023-UAT-HOLD-RELOCATE-20261130-110001, not an intact backup. Deletion stopped on pack-f28cdd17816f8e073e3f6e6bdd33186f797bab3b.rev with WinError 5. C free 3,811,348,480 bytes (~3.55 GiB), net reclaim 266,874,880 bytes in REV-003. REV-004 continues only remaining authorized HOLD deletion, ordinary read-only attribute handling first, no broad ACL changes or approval bypass, no recopy or repeat repair. N-003 review pending; normal build gate >=10 GiB unchanged; Guardian HOLD.
+
+
 ## 2026-11-30 — UAT relocation REV-002 PARTIAL: preserve pre-existing dangling links
 
 Existing D copy comparison passed (size/time, junction traversal excluded). Three of seven internal links already have missing targets in both copies under src-tauri/target/t. No repair or cutover attempted; both copies retained. REV-003 corrects the overstrict target-exists condition: preserve and remap the three known dangling links without creating targets or discarding evidence, verify other links, repair actual Git worktree registrations, then delete only verified redundant source under existing Owner move authorization. No tool approval bypass, no recopy or synthetic tests. C free 3,550,224,384 bytes (~3.31 GiB); no reclaimed space. N-003 review and normal build gate unchanged; Guardian HOLD.
