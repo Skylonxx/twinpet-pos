@@ -1,5 +1,12 @@
 # Twinpet POS — Master Plan Rebaseline
 
+## 2026-11-30 — CURRENT: N-003 independent source review OWNER APPROVED
+
+Owner explicitly approved one bounded read-only Codex independent review of the exact two-file final N-003 candidate. Prompt TPOS-MP1-CAND-N-003-INDEPENDENT-REVIEW-CODEX-PROMPT.md issued; report pending. Review actual A/B/C code, lock scope through domain creation, ordinary concurrency, fail-closed and Policy A behavior, direct regressions and fixture coverage. Distinguish source findings from runtime unknowns and existing availability limitations. One report and one next action; no automatic corrective loop. No source writes, build/test, merge, new architecture or Guardian work authorized. Formal successor phase remains pending; live main workflow authority unchanged.
+
+UAT relocation COMPLETE (REV-004); worktrees now on D, old C source/HOLD absent. Do not repeat relocation. Last reported C free 7.63 GiB, normal build BLOCKED below >=10 GiB and dependency/toolchain verification pending; this does not block read-only review. Guardian HOLD/STOP_LOOP active; normal-build Guardian policy unresolved. Offline First permanent; Gate-OFF, F-01/F-02 OPEN, M1 NOT_PASS and MP1.3/MP2/MP3 locked. Prior notes below are history.
+
+
 ## 2026-11-29 — CURRENT: Owner-approved UAT storage relocation (one bounded housekeeping packet)
 
 Owner authorized moving the historical TPOS023-UAT workspace from C: to a new D: location under Twinpet-POS to reclaim space. TPOS-UAT-RELOCATE-001 is now the active housekeeping packet; Codex CLI checks actual size, copies all contents and verifies byte/metadata fidelity, repairs only the affected linked-worktree path metadata, confirms repository/worktree identity and then removes only the verified redundant C: original. Stop on unsafe links, active users, custody mismatch, unsupported Git layout, insufficient space or unverified copy. No blanket cleanup, source edits, commit/merge, build/test, live data or Guardian authorization. Prompt TPOS-UAT-RELOCATE-001-CODEX-PROMPT.md; result pending Windows execution. Latest historical C free 3.558 GiB, actual reclaimed amount UNKNOWN; C >=10 GiB normal-build gate unchanged. No main/source or N-003 candidate relocation. Guardian HOLD; normal-build Guardian policy UNDETERMINED.
