@@ -1,5 +1,12 @@
 # TPOS-PROJECT-RECOVERY-001 — Owner-approved planning recovery
 
+## 2026-12-01 — CURRENT: N-004 focused concurrency correction OWNER APPROVED
+
+Owner approved one source-only Claude packet in existing isolated candidate, editing only durable_kv.rs. Prompt TPOS-MP1-CAND-N-004-CONCURRENCY-SOURCE-ONLY-CLAUDE-PROMPT.md issued; implementation report pending. N-003 A/C static pass retained, epoch_floor.rs byte-identical; correct B by holding a coherent existing serialization boundary from manifest decision through actual domain open/create and relevant epoch publication, with preserved lock order and liveness. Author deterministic competing native-route regression fixtures, including publication and commit/floor-error semantics; compile NOT_VERIFIED and tests NOT_RUN until separately authorized. No new architecture, risk expansion, Guardian, UAT relocation, broad audit or automatic correction loop. Existing Policy A/RISK-008 and Offline First/Gate-OFF unchanged. After delivery, focused independent acceptance of B, then target regression execution when normal build environment is ready.
+
+Formal successor phase remains pending GEMINI_OWNER; no live workflow trio edits or invented Gemini approval. Main f034301 unchanged; no merge/build/runtime authorization. F-01/F-02 OPEN, M1 NOT_PASS, MP1.3/MP2/MP3 LOCKED. UAT relocation COMPLETE; latest C 7.63 GiB, normal >=10 GiB gate and toolchain/dependency readiness still blocked; no additional cleanup authorized. Guardian HOLD/STOP_LOOP active. Prior notes are history.
+
+
 ## 2026-11-30 — CURRENT: N-003 independent review FAIL; one focused concurrency blocker
 
 Codex independent report received and read. SOURCE_REVIEW_FAIL (static): A positive absence and C floor/privileged-auth error propagation pass within inspected scope; B has one High same-process concurrency blocker. Final two-file hashes match Claude; main and candidate unchanged during review. Manifest lock is released by epoch_status_from_manifest before begin opens/creates the domain. A competing lease/epoch writer can establish absence then initialize a manifest after begin creates a domain, even in the same engine/process. Normal client ordering reduces exposure; no actual checkout data loss or startup reproduction claimed. Related VERIFYING→COMMITTED publication versus domain-open decision and commit/floor error reporting need bounded coverage. Existing interrupted-first-migration fail-closed availability limitation remains; no policy expansion. Compile NOT_VERIFIED and TM-01–16 NOT_RUN.
