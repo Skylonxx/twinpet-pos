@@ -1,5 +1,12 @@
 # Twinpet POS — Master Plan Dependencies (MP0 DRAFT)
 
+## 2026-12-03 — CURRENT: Desktop LAUNCHER_PREPARED; supervised runtime pending
+
+Codex REV-001 delivered Start-POS-Smoke-5180.bat, scripts/Start-POS-Smoke-5180.ps1 and QUICK-START-5180.md in D:/Twinpet-POS/TPOS-MP1-N004-AppSmoke. Reported SHA256 respectively FEDA6CE155967FBBF057FA3F5F456A29CE274B118A2C06640164F0261C3FB165, 7D83D76DA30C85B0E118E57CE17407EEC2010380F25DAA6106867A840DE93984, 88B03B6E0FADDB5B80164217FEA26F3BB879AE71020A98D94232A01AB7E4F4B3. PowerShell parser zero errors; BAT target present. Neither script executed, no Vite/app/WebView launch, no actual lab permissions/profile/egress proof. Existing pinned port-5180 EXE and source evidence reused; no rebuild, install, source/config, firewall/account/network change or service interruption. C point-in-time 7.95 GiB, D 984950554624 B. No runtime PASS.
+
+Next: Owner explicitly decides whether a temporary whole-host offline window is acceptable at physical console. If approved and practical, use existing TwinpetB13UAT login, follow Thai quick start, establish external IPv4/IPv6/DNS/VPN/virtual-route isolation and loopback before launch, maintain supervision, double-click BAT, observe normal first exit, type RESTART, observe second normal exit, preserve run evidence and return to Codex for independent assessment. Reconnect only after owned processes exit. No disconnection from remote-only access; if safe isolation or account access unavailable do not start. Script checks and samples are not continuous guarantees; actual profile placement, read-only supported IPC, COMMITTED manifest/floor, epoch/device stability, clean process exit and consistent state copies need evidence. No fake preseed, sales/live data, Guardian, rebuild or repeated audit. Prior approval covers preparation, not whole-host outage. N-004 88/88 native PASS; app build PASS; M1 NOT_PASS, F-01/F-02 OPEN; Offline First/Gate-OFF retained. Owner final authority. Prior notes historical.
+
+
 ## 2026-12-02 — CURRENT: Desktop launcher blocked; supervised preparation REV-001
 
 Codex LAUNCHER_BLOCKED / APP_SMOKE_NOT_RUN. No BAT or PS1 delivered or syntax-checked. Focused verification matched EXE 17147904 B SHA256 83A74A094889DA4CA2985558C5D5722725551A355CCFE5B49C98ED19CE653C8E, work three-file delta and pins; C 7.887 GiB, D 984950579200 B, port 5180 no matching TCP entries at observation. Session 0, no interactive lab; no network test, launch, build, install or source change. N-004 native 88/88 and app build PASS unchanged. No runtime evidence.
