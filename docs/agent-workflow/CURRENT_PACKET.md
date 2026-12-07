@@ -1,5 +1,13 @@
 # Current Work Packet
 
+## Current MP1 handoff — documentation restoration (2026-12-07)
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Owner authorized documentation restoration on `planning/mp0-rebaseline-20261121`. This packet reconciles the existing handoff and records the N-004 dependency without opening engineering. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) still govern MP1/M1. The previous launcher completion pointer is superseded by HOLD. Earlier packet records below are historical.
+
+The N-004 startup/committed-restart smoke remains `NOT_RUN`. R1 independent review failed. R2 reported `ARCHITECTURE_BLOCKED` with partial R-05 evidence-reader work and no independent R2 acceptance. See [Progress](../PROGRESS.md) for exact report references, limited native and build evidence, and synthetic regression results. Preserve Guardian N-002 and N-004 Remote Launcher artifacts, the deliberately stale trusted manifest and the existing runtime pins. No R3 or V1/VM work is authorized.
+
+M1 is `NOT_PASS`, project F-01/F-02 are `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain binding. The [Authority Matrix](AUTHORITY_MATRIX.md) and [Next Action](NEXT_ACTION.md) control any further handoff.
+
 ## Return/Refund V1 — Packet 023 offline-first shift close: SOURCE CLOSED (2026-10-28)
 
 - Packet 023 (offline-first deferred server-authoritative shift close + continuity/fail-closed/pending-lookup remediations) is **SOURCE_CLOSED** on top of `c8f18f8`: Codex Third Re-review `PASS_WITH_NOTES` (source review only; Codex ran no tests) + Claude source-closure gates (targeted 206/206 + corrected dialog tests 38/38, `tsc` 0, lint delta 0 new, full unit failing-name set == HEAD baseline set, modified Rules spec 6/6). Commit recorded in the git log and in `TPOS-RETURN-REFUND-V1-OFFLINE-FIRST-SHIFT-CLOSE-CLAUDE-023-SOURCE-CLOSURE-REPORT`.

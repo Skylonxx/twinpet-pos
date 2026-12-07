@@ -6,6 +6,12 @@ Read `AGENTS.md` first. Role detail files live in [`docs/ai-roles/`](../ai-roles
 
 ---
 
+## Current Owner routing for MP1
+
+The Owner's 2026-12-01 decision retired Gemini from active routing. The 2026-12-07 documentation restoration records that decision in the existing workflow. Khun Chat (Product Owner) holds final decision authority. ChatGPT coordinates planning, architecture and scope. Claude implements within the approved packet and completes developer self-review. Codex independently reviews and performs scoped tests where authorized. When the agentchattr coordinator is used, its coordination role stays separate from the independent reviewer. The safety gate's BLOCK and the UI/UX-only role's limits still apply.
+
+Use [Decisions](../DECISIONS.md), [State](STATE.md), [Current Packet](CURRENT_PACKET.md) and [Next Action](NEXT_ACTION.md) for this handoff. Escalate decisions requiring authority through ChatGPT to the Owner. Gemini references in the historical tables below and in earlier role, skill and protocol instructions describe the former relay and approval route. Existing restrictions on scope, commits, main, integration, production and release continue to require the appropriate explicit Owner authorization. This routing note records no successor implementation approval.
+
 ## 1. Hierarchy at a glance
 
 ```

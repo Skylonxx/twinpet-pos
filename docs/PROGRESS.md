@@ -1,5 +1,18 @@
 # Twinpet POS — Progress / Evidence Register (MP0 DRAFT)
 
+## 2026-12-07 — Current MP1 evidence and handoff
+
+- **MP0/M0** is partial. **MP1.1 / MP1.2** completed their read-only work with `MP1_001_PARTIAL_IDENTITY` and `MP1_002_PARTIAL_CLASSIFICATION`. **MP1-R01** completed with integration blockers. **MP1-P01** is Owner-accepted as a planning contract. The re-entry verified the planning branch at `b7cbec4801adff21584d9d3f77304bcce2cc9528` and recorded `MASTERPLAN_DEPENDENCY_BLOCKED`. The integration decision selected the existing N-004 smoke ahead of checkout identity integration.
+- **Candidate N / N-004.** The planning record retains the limited independent native validation (88/88) and the debug app build/artifact evidence. The actual startup and committed restart are `NOT_RUN`. Codex independently returned `REVIEW_FAIL_CORRECTION_REQUIRED` for R1. Claude reported `ARCHITECTURE_BLOCKED` for R2, with prelaunch profile, egress and loaded-file integrity unresolved. R2 delivered partial R-05 evidence-reader work and reported 78/78 targeted synthetic checks. The R1 regression was incomplete (113 pass, 3 fail, then harness crash on the second attempt). R2 has no independent acceptance. There is no app runtime or integration acceptance.
+- **Current handoff.** Guardian N-002 and the N-004 Remote Launcher are on HOLD. Their artifacts, the deliberately stale trusted manifest and existing runtime pins are preserved. M1 `NOT_PASS`, project F-01/F-02 `OPEN`, Candidate I / MP1.3 / MP2 / MP3 `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain in force. See [State](agent-workflow/STATE.md), [Current Packet](agent-workflow/CURRENT_PACKET.md) and [Next Action](agent-workflow/NEXT_ACTION.md) for the pending Owner decision. Earlier launcher continuation entries are historical.
+
+Reports under `C:/Users/Narachat/OneDrive/Ai-Report/twinpet-pos`:
+
+- `Codex/TPOS-MP1-MASTERPLAN-REENTRY-REPORT.md`, lines 3–17 for plan status and dependencies. The suggested Candidate I sequencing action at line 21 was withdrawn by the Owner's restoration instruction.
+- `Codex/TPOS-MP1-INTEGRATION-DECISION-CODEX-REPORT.md`, lines 7–19 and 37–42.
+- `Codex/TPOS-MP1-N004-R1-APP-SMOKE-REMOTE-LAUNCHER-CODEX-REVIEW-REPORT.md`, lines 182–186.
+- `Claude/TPOS-MP1-N004-R2-APP-SMOKE-REMOTE-LAUNCHER-CORRECTIVE-REPORT.md`, lines 5–21, 155–184, 198–202 and 241–245.
+
 ## 2026-12-03 — CURRENT: Remote-compatible launcher incomplete; Claude implementation handoff
 
 Codex remote report BLOCKED, diagnostic BAT/PS1 only, runtime NOT_RUN. Lab Session 6 disconnected; loaded temporary profile C:/Users/TEMP, separate unloaded lab profile, fresh D access untested. C 6.26 GiB, D 984950542336 B; 5180 free at observation. Pinned EXE 83A74A094889DA4CA2985558C5D5722725551A355CCFE5B49C98ED19CE653C8E and three-path status matched per report. One exact app+lab SID non-loopback IPv4/IPv6 Block probe created, ActiveStore filters verified, removed; zero remaining probe rules. No effective denial, Node/WebView checks, proxy deny, setup/cleanup scripts or actual GUI. Do not run old launcher to bypass containment. No source/build/live data/network outage.

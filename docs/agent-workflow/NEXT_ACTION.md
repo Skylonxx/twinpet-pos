@@ -1,5 +1,11 @@
 # Next Action
 
+## Current MP1 next action — Owner decision (2026-12-07)
+
+**The Product Owner records a disposition for the existing N-004 startup/committed-restart dependency under MP1.** The decision must respect the existing isolation prerequisites and acceptance criteria in the [Master Plan](../MASTER-PLAN.md) and [Gantt](../planning/MASTER-PLAN-GANTT.md). The smoke requires proven native/WebView profile and session isolation and external egress containment before launch, then real UI/IPC, a native COMMITTED first boot and the same epoch/device after normal restart.
+
+Until that decision, the N-004 Remote Launcher and Guardian N-002 stay on HOLD and startup/restart stays `NOT_RUN`. The prior Candidate I sequencing suggestion was withdrawn. The Owner has approved no move ahead of N-004. Candidate I and MP1.3/MP2/MP3 remain unauthorized, M1 remains `NOT_PASS`, and there is no active implementation packet or parallel assignment. See [Progress](../PROGRESS.md) and the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier next actions below are historical.
+
 ## Return/Refund V1 — Packet 023 offline-first shift close: SOURCE CLOSED (2026-10-28)
 
 - Packet 023 (offline-first deferred server-authoritative shift close + continuity/fail-closed/pending-lookup remediations) is **SOURCE_CLOSED** on top of `c8f18f8`: Codex Third Re-review `PASS_WITH_NOTES` (source review only; Codex ran no tests) + Claude source-closure gates (targeted 206/206 + corrected dialog tests 38/38, `tsc` 0, lint delta 0 new, full unit failing-name set == HEAD baseline set, modified Rules spec 6/6). Commit recorded in the git log and in `TPOS-RETURN-REFUND-V1-OFFLINE-FIRST-SHIFT-CLOSE-CLAUDE-023-SOURCE-CLOSURE-REPORT`.

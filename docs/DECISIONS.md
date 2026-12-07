@@ -1,5 +1,11 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-12-07 — Owner approves restoration of the existing workflow
+
+- The Owner authorized one documentation-only update on `planning/mp0-rebaseline-20261121` in `Prompt/TPOS-RESTORE-WORKFLOW.md`. Read `AGENTS.md`, the applicable role and skills, the Master Plan/Gantt and the current workflow records before proposing or routing work. The Master Plan/Gantt govern order and acceptance, the [Authority Matrix](agent-workflow/AUTHORITY_MATRIX.md) governs approvals, and Progress records evidence.
+- The 2026-12-01 Owner routing remains current. ChatGPT coordinates planning/architecture and scope, Claude implements and self-reviews, and Codex independently reviews/tests within the approved scope. The Owner decides authority matters. Each completed packet includes its normal report and updates Progress and the applicable live workflow records in that packet's authorized scope.
+- Guardian N-002 and the N-004 Remote Launcher remain on HOLD. The prior Candidate I sequencing suggestion was withdrawn. The Owner has approved no move ahead of N-004. No R3, V1/VM, source, runtime, phase change or parallel engineering is authorized. M1 remains `NOT_PASS`, F-01/F-02 `OPEN`, Candidate I and MP1.3/MP2/MP3 `NOT AUTHORIZED`. Offline First, Policy A, RISK-008, Gate-OFF and the existing acceptance order still apply. See [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-03 — CURRENT: Remote-compatible launcher incomplete; Claude implementation handoff
 
 Codex remote report BLOCKED, diagnostic BAT/PS1 only, runtime NOT_RUN. Lab Session 6 disconnected; loaded temporary profile C:/Users/TEMP, separate unloaded lab profile, fresh D access untested. C 6.26 GiB, D 984950542336 B; 5180 free at observation. Pinned EXE 83A74A094889DA4CA2985558C5D5722725551A355CCFE5B49C98ED19CE653C8E and three-path status matched per report. One exact app+lab SID non-loopback IPv4/IPv6 Block probe created, ActiveStore filters verified, removed; zero remaining probe rules. No effective denial, Node/WebView checks, proxy deny, setup/cleanup scripts or actual GUI. Do not run old launcher to bypass containment. No source/build/live data/network outage.

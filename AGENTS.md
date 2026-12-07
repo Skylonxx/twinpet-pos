@@ -1,5 +1,11 @@
 # Twinpet ERP/POS
 
+## Current work and handoff
+
+Before proposing or acting on a packet, read the current tip of `planning/mp0-rebaseline-20261121`. Use the [Master Plan](docs/MASTER-PLAN.md) and [Gantt](docs/planning/MASTER-PLAN-GANTT.md) for scope, order and acceptance. Use the [Authority Matrix](docs/agent-workflow/AUTHORITY_MATRIX.md), [State](docs/agent-workflow/STATE.md), [Current Packet](docs/agent-workflow/CURRENT_PACKET.md) and [Next Action](docs/agent-workflow/NEXT_ACTION.md) for authorization and live handoff. Check [Decisions](docs/DECISIONS.md) and [Progress](docs/PROGRESS.md) for the Owner's decision and supporting evidence.
+
+Keep launcher prompts short. Reference the addressed agent and mode, the prompt path, current planning revision and MasterPlan item, the live handoff records, the applicable role and skills, one objective, acceptance criteria, and the authorized scope and stop condition. ChatGPT uses these same records when coordinating. Each completed packet records its normal report and reconciles Progress and the applicable workflow pointers in the same authorized scope, including the evidence, verdict and one next action or blocker.
+
 This is a multi-branch pet retail ERP/POS system.
 
 Core domains:

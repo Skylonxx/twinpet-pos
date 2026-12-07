@@ -1,5 +1,7 @@
 # AI Roles — Twinpet POS
 
+> **Current MP1 handoff.** Use the [Authority Matrix](../agent-workflow/AUTHORITY_MATRIX.md) and [Next Action](../agent-workflow/NEXT_ACTION.md) with the [Master Plan](../MASTER-PLAN.md) before assigning work. ChatGPT handles planning and architecture coordination, the Owner makes final decisions, Claude implements, and Codex independently reviews and tests as scoped. The Gemini route and examples below describe the historical relay. Keep the existing role boundaries and applicable [skills](../skills/README.md).
+
 Central location for AI agent roles. Any agent should load the correct role file before acting.
 
 **Project root instructions:** `AGENTS.md` (always read first).

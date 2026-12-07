@@ -1,5 +1,7 @@
 # SKILL: Agent Routing
 
+> **Current MP1 routing.** Follow the current section of the [Authority Matrix](../agent-workflow/AUTHORITY_MATRIX.md) and the [live handoff](../agent-workflow/NEXT_ACTION.md) when using this skill. The Gemini routing below records the historical topology. Existing role separation, safety restrictions and authorization boundaries apply.
+
 This project uses a coordinated multi-agent workflow. AI roles must be explicitly loaded and respected.
 
 ## Topology
