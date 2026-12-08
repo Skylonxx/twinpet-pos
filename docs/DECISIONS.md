@@ -1,5 +1,12 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-12-08 — Owner disposition for the N-004 app-level offline smoke
+
+- The Dec 7 primary-account offline preparation returned `BLOCKED_EXISTING_ISOLATION`. The Dec 8 isolated-build preparation returned `BLOCKED_TEST_ISOLATION` on the dedicated-session, profile/DPAPI and loaded-file integrity prerequisites. Both stopped before execution.
+- For this smoke only, the Owner approved running under the primary Narachat account, with ordinary OS/WebView2/DPAPI CurrentUser effects, test POS data separated at application level, and trusted-machine file hashes taken before and after the run. The Owner will physically disconnect external networking when a supervised offline smoke is ready. Real POS storage, credentials, and production services remain outside scope. This approval claims no OS sandbox or continuous integrity enforcement.
+- Claude recorded one locked/offline debug app build with exit 0. Codex returned `REVIEW_BLOCKED` for the supplied procedure. Runtime remains `NOT_RUN`. The Thai run card lacks supported read-only IPC and canonical device/epoch capture for both boots, test-writer exit checks before each snapshot, and a metadata-only baseline and comparison for the real Local/Roaming POS roots. Its preflight also leaves WebView2 data-directory overrides and external IPv4/IPv6 routes unverified. ChatGPT takes the scoped run-card disposition to the Owner before any launch. See [Progress](PROGRESS.md) for the pinned artifact and independent report.
+- M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
 ## 2026-12-07 — Owner approves restoration of the existing workflow
 
 - The Owner authorized one documentation-only update on `planning/mp0-rebaseline-20261121` in `Prompt/TPOS-RESTORE-WORKFLOW.md`. Read `AGENTS.md`, the applicable role and skills, the Master Plan/Gantt and the current workflow records before proposing or routing work. The Master Plan/Gantt govern order and acceptance, the [Authority Matrix](agent-workflow/AUTHORITY_MATRIX.md) governs approvals, and Progress records evidence.

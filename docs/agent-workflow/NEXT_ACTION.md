@@ -1,10 +1,10 @@
 # Next Action
 
-## Current MP1 next action — Owner decision (2026-12-07)
+## Current MP1 next action — N-004 run-card blocker for ChatGPT and Owner (2026-12-08)
 
-**The Product Owner records a disposition for the existing N-004 startup/committed-restart dependency under MP1.** The decision must respect the existing isolation prerequisites and acceptance criteria in the [Master Plan](../MASTER-PLAN.md) and [Gantt](../planning/MASTER-PLAN-GANTT.md). The smoke requires proven native/WebView profile and session isolation and external egress containment before launch, then real UI/IPC, a native COMMITTED first boot and the same epoch/device after normal restart.
+**ChatGPT takes the specific run-card blocker to the Owner for disposition before launch.** The Thai run card lacks supported read-only IPC and canonical device/epoch capture for both boots, test-writer exit checks before each snapshot, and a metadata-only baseline and comparison for the real Local/Roaming POS roots. Its preflight also leaves WebView2 data-directory overrides and external IPv4/IPv6 routes unverified. See [Progress](../PROGRESS.md) for the pinned artifact and review report. The Dec 8 [Owner disposition](../DECISIONS.md) governs the single supervised offline smoke. Its acceptance requires UI, supported IPC, a native COMMITTED manifest and floor, and the same canonical device ID and active epoch after normal restart.
 
-Until that decision, the N-004 Remote Launcher and Guardian N-002 stay on HOLD and startup/restart stays `NOT_RUN`. The prior Candidate I sequencing suggestion was withdrawn. The Owner has approved no move ahead of N-004. Candidate I and MP1.3/MP2/MP3 remain unauthorized, M1 remains `NOT_PASS`, and there is no active implementation packet or parallel assignment. See [Progress](../PROGRESS.md) and the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier next actions below are historical.
+Independent verdict `REVIEW_BLOCKED`. Runtime `NOT_RUN`. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. No active implementation packet or parallel assignment. Earlier next actions below are historical.
 
 ## Return/Refund V1 — Packet 023 offline-first shift close: SOURCE CLOSED (2026-10-28)
 

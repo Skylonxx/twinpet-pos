@@ -1,12 +1,12 @@
 # Current Work Packet
 
-## Current MP1 handoff — documentation restoration (2026-12-07)
+## Current MP1 handoff — N-004 app-level test build reviewed (2026-12-08)
 
-`ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Owner authorized documentation restoration on `planning/mp0-rebaseline-20261121`. This packet reconciles the existing handoff and records the N-004 dependency without opening engineering. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) still govern MP1/M1. The previous launcher completion pointer is superseded by HOLD. Earlier packet records below are historical.
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) govern MP1/M1. The [Owner disposition](../DECISIONS.md) approved limited environment exceptions for the supervised N-004 smoke. Earlier packet records below are historical.
 
-The N-004 startup/committed-restart smoke remains `NOT_RUN`. R1 independent review failed. R2 reported `ARCHITECTURE_BLOCKED` with partial R-05 evidence-reader work and no independent R2 acceptance. See [Progress](../PROGRESS.md) for exact report references, limited native and build evidence, and synthetic regression results. Preserve Guardian N-002 and N-004 Remote Launcher artifacts, the deliberately stale trusted manifest and the existing runtime pins. No R3 or V1/VM work is authorized.
+Claude delivered the isolated test build `com.twinpet.pos.n004test`. Independent review returned `REVIEW_BLOCKED` and startup/restart remain `NOT_RUN`. The Thai run card lacks supported read-only IPC and canonical device/epoch capture for both boots, test-writer exit checks before each snapshot, and a metadata-only baseline and comparison for the real Local/Roaming POS roots. Its preflight also leaves WebView2 data-directory overrides and external IPv4/IPv6 routes unverified. See [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md). R1 failed independent review and R2 remains `ARCHITECTURE_BLOCKED` with partial R-05 evidence-reader work and no independent acceptance. Preserve their artifacts, the deliberately stale trusted manifest and existing runtime pins.
 
-M1 is `NOT_PASS`, project F-01/F-02 are `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain binding. The [Authority Matrix](AUTHORITY_MATRIX.md) and [Next Action](NEXT_ACTION.md) control any further handoff.
+M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 
 ## Return/Refund V1 — Packet 023 offline-first shift close: SOURCE CLOSED (2026-10-28)
 

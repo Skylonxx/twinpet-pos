@@ -1,10 +1,12 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — Owner workflow restoration (2026-12-07)
+## Current MP1 handoff — N-004 offline smoke preparation blocked (2026-12-08)
 
-The product roadmap is at **MP1 — Preserve / Integrate known-good UAT**. M0 has a scoped read-only handoff with formal phase selection pending. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner is the final authority under the [Authority Matrix](AUTHORITY_MATRIX.md). The earlier SEC-001 and Return/Refund entries below are historical.
+MP1 remains **Preserve / Integrate known-good UAT**. M0 has a scoped read-only handoff with formal phase selection pending. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority under the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier sections below are historical.
 
-Current disposition is `MASTERPLAN_DEPENDENCY_BLOCKED`. N-004 app startup and committed restart are `NOT_RUN`. Guardian N-002 and the N-004 Remote Launcher are on HOLD. M1 is `NOT_PASS`, project F-01/F-02 are `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain binding. See [Progress](../PROGRESS.md) for evidence, [Current Packet](CURRENT_PACKET.md) for scope and [Next Action](NEXT_ACTION.md) for the Owner handoff.
+`MASTERPLAN_DEPENDENCY_BLOCKED`. The [Owner disposition](../DECISIONS.md) replaced the prior pending decision for this smoke. The isolated app-level build exists and the independent verdict is `REVIEW_BLOCKED`. Runtime `NOT_RUN`. See [Progress](../PROGRESS.md) for evidence, [Current Packet](CURRENT_PACKET.md) for scope and [Next Action](NEXT_ACTION.md) for the run-card blocker.
+
+M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 
 ## Return/Refund V1 — Packet 023 offline-first shift close: SOURCE CLOSED (2026-10-28)
 
