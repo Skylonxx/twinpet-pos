@@ -1,10 +1,16 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
-## 2026-12-08 — Owner disposition for the N-004 app-level offline smoke
+## 2026-12-08 — Owner-approved N-004 run-card correction and review
+
+- The Owner authorized one run-card correction and focused independent review with planning reconciliation under `Prompt/TPOS-N004-RUN-CARD-CORRECTION.md`. This replaced the earlier pending run-card disposition. The approved primary-account and supervised offline conditions remain in effect.
+- Claude returned `RUN_CARD_CORRECTED_READY_FOR_REVIEW`. Codex returned `RUN_CARD_REVIEW_BLOCKED`. Smoke runtime is `NOT_RUN`. Require successful normal exit and exact native provenance for both boots, refuse root reparse points and surface metadata lookup errors, and retain the owned process identities through each writer drain before snapshots and reconnect. ChatGPT takes these residuals to the Owner before launch. See [Progress](PROGRESS.md) for the hash and reports.
+- M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## 2026-12-08 — Original N-004 app-level offline smoke disposition (historical review)
 
 - The Dec 7 primary-account offline preparation returned `BLOCKED_EXISTING_ISOLATION`. The Dec 8 isolated-build preparation returned `BLOCKED_TEST_ISOLATION` on the dedicated-session, profile/DPAPI and loaded-file integrity prerequisites. Both stopped before execution.
 - For this smoke only, the Owner approved running under the primary Narachat account, with ordinary OS/WebView2/DPAPI CurrentUser effects, test POS data separated at application level, and trusted-machine file hashes taken before and after the run. The Owner will physically disconnect external networking when a supervised offline smoke is ready. Real POS storage, credentials, and production services remain outside scope. This approval claims no OS sandbox or continuous integrity enforcement.
-- Claude recorded one locked/offline debug app build with exit 0. Codex returned `REVIEW_BLOCKED` for the supplied procedure. Runtime remains `NOT_RUN`. The Thai run card lacks supported read-only IPC and canonical device/epoch capture for both boots, test-writer exit checks before each snapshot, and a metadata-only baseline and comparison for the real Local/Roaming POS roots. Its preflight also leaves WebView2 data-directory overrides and external IPv4/IPv6 routes unverified. ChatGPT takes the scoped run-card disposition to the Owner before any launch. See [Progress](PROGRESS.md) for the pinned artifact and independent report.
+- Claude recorded one locked/offline debug app build with exit 0. Codex returned `REVIEW_BLOCKED` for the supplied procedure. Runtime remains `NOT_RUN`. The Thai run card lacks supported read-only IPC and canonical device/epoch capture for both boots, test-writer exit checks before each snapshot, and a metadata-only baseline and comparison for the real Local/Roaming POS roots. Its preflight also leaves WebView2 data-directory overrides and external IPv4/IPv6 routes unverified. That review routed the original run-card gaps to the Owner. See [Progress](PROGRESS.md) for the pinned artifact and independent report.
 - M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 
 ## 2026-12-07 — Owner approves restoration of the existing workflow

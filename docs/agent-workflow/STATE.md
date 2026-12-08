@@ -1,10 +1,10 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — N-004 offline smoke preparation blocked (2026-12-08)
+## Current MP1 handoff — N-004 run-card review blocked (2026-12-08)
 
 MP1 remains **Preserve / Integrate known-good UAT**. M0 has a scoped read-only handoff with formal phase selection pending. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority under the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier sections below are historical.
 
-`MASTERPLAN_DEPENDENCY_BLOCKED`. The [Owner disposition](../DECISIONS.md) replaced the prior pending decision for this smoke. The isolated app-level build exists and the independent verdict is `REVIEW_BLOCKED`. Runtime `NOT_RUN`. See [Progress](../PROGRESS.md) for evidence, [Current Packet](CURRENT_PACKET.md) for scope and [Next Action](NEXT_ACTION.md) for the run-card blocker.
+`MASTERPLAN_DEPENDENCY_BLOCKED`. The [Owner-approved run-card correction](../DECISIONS.md) was delivered and independently reviewed. The verdict is `RUN_CARD_REVIEW_BLOCKED` and runtime remains `NOT_RUN`. See [Progress](../PROGRESS.md) for evidence and [Next Action](NEXT_ACTION.md) for the remaining conditions.
 
 M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 
