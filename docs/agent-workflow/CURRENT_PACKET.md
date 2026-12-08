@@ -1,10 +1,10 @@
 # Current Work Packet
 
-## Current MP1 handoff — N-004 three-point run-card correction reviewed (2026-12-08)
+## Current MP1 handoff — N-004 Owner-supervised manual offline smoke (2026-12-08)
 
-`ACTIVE_IMPLEMENTATION_PACKET=NONE`. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) govern MP1/M1. The [Owner disposition](../DECISIONS.md) authorized the three-point run-card correction and focused review. Earlier packet records below are historical.
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) govern MP1/M1. The [Owner disposition](../DECISIONS.md) authorizes the existing startup and committed-restart smoke with manual process observations. Earlier packet records below are historical.
 
-Claude delivered the revision for the isolated test build `com.twinpet.pos.n004test` with verdict `RUN_CARD_3POINT_FIXED_READY_FOR_REVIEW`. Independent review returned `RUN_CARD_3POINT_REVIEW_BLOCKED`. Startup and restart remain `NOT_RUN`. The writer check skips unregistered candidates with missing creation time, exempts WebView2 baseline PIDs without checking creation identity, and can accept a substring or path prefix as test-profile proof. Treat unresolved identities as STOP and require the exact WebView2 data directory before snapshots or reconnect. See [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md). R1 failed independent review and R2 remains `ARCHITECTURE_BLOCKED` with partial R-05 evidence-reader work and no independent acceptance. Preserve their artifacts, the deliberately stale trusted manifest and existing runtime pins.
+Codex delivered `RUN-CARD-MANUAL-TH.md` for the isolated build `com.twinpet.pos.n004test`. Preparation `MANUAL_SMOKE_READY_FOR_OWNER`, runtime `NOT_RUN`. The prior helper's `RUN_CARD_3POINT_REVIEW_BLOCKED` remains historical evidence. Normal exit and exact stderr provenance, metadata-only real-root checks and consistent post-exit snapshots are still required. See [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md). R1 failed independent review and R2 remains `ARCHITECTURE_BLOCKED` with partial R-05 evidence-reader work and no independent acceptance. Preserve their artifacts, the deliberately stale trusted manifest and existing runtime pins.
 
 M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 

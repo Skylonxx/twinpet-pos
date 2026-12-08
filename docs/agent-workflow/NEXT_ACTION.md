@@ -1,10 +1,10 @@
 # Next Action
 
-## Current MP1 next action — N-004 writer-check blocker for Owner disposition (2026-12-08)
+## Current MP1 next action — Owner runs the N-004 manual offline smoke (2026-12-08)
 
-**ChatGPT takes the remaining writer-check blocker to the Owner before launch.** The writer check skips unregistered candidates with missing creation time, exempts WebView2 baseline PIDs without checking creation identity, and can accept a substring or path prefix as test-profile proof. Treat unresolved identities as STOP and require the exact WebView2 data directory before snapshots or reconnect. See [Progress](../PROGRESS.md) for the pinned card and review report. The normal-exit/provenance and metadata procedure findings are resolved. The Dec 8 [Owner disposition](../DECISIONS.md) governs the supervised offline smoke. Acceptance requires UI, supported IPC, a native COMMITTED manifest and floor, and the same canonical device ID and active epoch after normal restart.
+**The Owner follows `RUN-CARD-MANUAL-TH.md` at the physical console under the normal Narachat account.** `D:/Twinpet-POS/TPOS-MP1-N004-AppSmoke/isolated-test-build/RUN-CARD-MANUAL-TH.md` is 41,919 bytes with SHA-256 `3C14C02A66B1D8137D6747A24D42709F68082741C76C1A279C55A6AFD2A0ABB0`. Complete preflight before disconnecting and reconnect only once the intended test processes are closed and no production activity is queued. Preserve both boot snapshots and run evidence for independent Codex assessment afterward. No separate preparatory review or approval is pending for this scoped smoke. See [Decisions](../DECISIONS.md) and [Progress](../PROGRESS.md).
 
-Independent verdict `RUN_CARD_3POINT_REVIEW_BLOCKED`. Runtime `NOT_RUN`. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. No active implementation packet or parallel assignment. Earlier next actions below are historical.
+Preparation `MANUAL_SMOKE_READY_FOR_OWNER`. Runtime `NOT_RUN`. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. No active implementation packet or parallel assignment. Earlier next actions below are historical.
 
 ## Return/Refund V1 — Packet 023 offline-first shift close: SOURCE CLOSED (2026-10-28)
 

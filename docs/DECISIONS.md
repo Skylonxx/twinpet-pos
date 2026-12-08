@@ -1,10 +1,16 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
-## 2026-12-08 — Owner-approved N-004 three-point run-card review
+## 2026-12-08 — Owner-approved N-004 manual offline smoke
+
+- The Owner directed the team to stop engineering the process-ownership helper and approved the manual procedure in `Prompt/TPOS-N004-MANUAL-OFFLINE-SMOKE.md`. For this supervised smoke only, the Owner replaced the process-ownership helper with Task Manager Details and ordinary read-only process observations after normal window closure, before each snapshot and before reconnect. The Owner accepts that point-in-time manual observation can miss background processes. Visible test writers or genuinely unclear ownership still stop copying and reconnecting.
+- The historical `RUN_CARD_3POINT_REVIEW_BLOCKED` and its technical finding remain documented below. This decision supersedes the helper for this smoke. The normal-exit/provenance and real-root metadata procedures remain required. The primary Narachat account, app-level POS data separation, ordinary OS/DPAPI/WebView2 effects, trusted-host before/after hashes and physical disconnect are the controlling environment terms. Real POS data, credentials and production activity are outside scope.
+- Codex prepared `MANUAL_SMOKE_READY_FOR_OWNER`. Runtime `NOT_RUN`. The Owner follows the [manual handoff](agent-workflow/NEXT_ACTION.md) at the physical console. Independent review of actual evidence follows the smoke. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## 2026-12-08 — N-004 three-point run-card review (historical)
 
 - The Owner approved the three previously identified run-card corrections, focused independent review and planning reconciliation in `Prompt/TPOS-N004-RUN-CARD-3POINT-FIX.md`. The earlier approval for the supervised offline smoke and its environment conditions still governs this scope.
 - Claude returned `RUN_CARD_3POINT_FIXED_READY_FOR_REVIEW`. Codex resolved the normal-exit/provenance and metadata findings. The verdict is `RUN_CARD_3POINT_REVIEW_BLOCKED` and runtime is `NOT_RUN`. The writer check skips unregistered candidates with missing creation time, exempts WebView2 baseline PIDs without checking creation identity, and can accept a substring or path prefix as test-profile proof. Treat unresolved identities as STOP and require the exact WebView2 data directory before snapshots or reconnect.
-- ChatGPT takes the residual writer-check blocker to the Owner before launch. See [Progress](PROGRESS.md) for the pinned card and evidence. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+- That review routed the writer-check residual to the Owner. The Owner disposition above governs the manual smoke. See [Progress](PROGRESS.md) for the pinned card and evidence. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 
 ## 2026-12-08 — Initial Owner-approved N-004 run-card correction and review (historical)
 
