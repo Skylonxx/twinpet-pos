@@ -1,10 +1,10 @@
 # Next Action
 
-## Current MP1 next action — N-004 corrected run card needs Owner disposition (2026-12-08)
+## Current MP1 next action — N-004 writer-check blocker for Owner disposition (2026-12-08)
 
-**ChatGPT takes the remaining run-card blockers to the Owner before launch.** Require successful normal exit and exact native provenance for both boots, refuse root reparse points and surface metadata lookup errors, and retain the owned process identities through each writer drain before snapshots and reconnect. See [Progress](../PROGRESS.md) for the pinned card and review report. The Dec 8 [Owner disposition](../DECISIONS.md) governs the supervised offline smoke. Acceptance requires UI, supported IPC, a native COMMITTED manifest and floor, and the same canonical device ID and active epoch after normal restart.
+**ChatGPT takes the remaining writer-check blocker to the Owner before launch.** The writer check skips unregistered candidates with missing creation time, exempts WebView2 baseline PIDs without checking creation identity, and can accept a substring or path prefix as test-profile proof. Treat unresolved identities as STOP and require the exact WebView2 data directory before snapshots or reconnect. See [Progress](../PROGRESS.md) for the pinned card and review report. The normal-exit/provenance and metadata procedure findings are resolved. The Dec 8 [Owner disposition](../DECISIONS.md) governs the supervised offline smoke. Acceptance requires UI, supported IPC, a native COMMITTED manifest and floor, and the same canonical device ID and active epoch after normal restart.
 
-Independent verdict `RUN_CARD_REVIEW_BLOCKED`. Runtime `NOT_RUN`. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. No active implementation packet or parallel assignment. Earlier next actions below are historical.
+Independent verdict `RUN_CARD_3POINT_REVIEW_BLOCKED`. Runtime `NOT_RUN`. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. No active implementation packet or parallel assignment. Earlier next actions below are historical.
 
 ## Return/Refund V1 — Packet 023 offline-first shift close: SOURCE CLOSED (2026-10-28)
 

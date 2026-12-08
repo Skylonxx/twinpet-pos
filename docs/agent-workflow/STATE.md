@@ -1,10 +1,10 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — N-004 run-card review blocked (2026-12-08)
+## Current MP1 handoff — N-004 three-point run-card review blocked (2026-12-08)
 
 MP1 remains **Preserve / Integrate known-good UAT**. M0 has a scoped read-only handoff with formal phase selection pending. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority under the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier sections below are historical.
 
-`MASTERPLAN_DEPENDENCY_BLOCKED`. The [Owner-approved run-card correction](../DECISIONS.md) was delivered and independently reviewed. The verdict is `RUN_CARD_REVIEW_BLOCKED` and runtime remains `NOT_RUN`. See [Progress](../PROGRESS.md) for evidence and [Next Action](NEXT_ACTION.md) for the remaining conditions.
+`MASTERPLAN_DEPENDENCY_BLOCKED`. The [Owner-approved three-point correction](../DECISIONS.md) was delivered and independently reviewed. Verdict `RUN_CARD_3POINT_REVIEW_BLOCKED`, runtime `NOT_RUN`. The normal-exit/provenance and metadata findings are resolved. [Progress](../PROGRESS.md) records the pinned card and [Next Action](NEXT_ACTION.md) identifies the residual writer-check blocker.
 
 M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 

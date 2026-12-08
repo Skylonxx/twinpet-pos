@@ -1,9 +1,15 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
-## 2026-12-08 — Owner-approved N-004 run-card correction and review
+## 2026-12-08 — Owner-approved N-004 three-point run-card review
+
+- The Owner approved the three previously identified run-card corrections, focused independent review and planning reconciliation in `Prompt/TPOS-N004-RUN-CARD-3POINT-FIX.md`. The earlier approval for the supervised offline smoke and its environment conditions still governs this scope.
+- Claude returned `RUN_CARD_3POINT_FIXED_READY_FOR_REVIEW`. Codex resolved the normal-exit/provenance and metadata findings. The verdict is `RUN_CARD_3POINT_REVIEW_BLOCKED` and runtime is `NOT_RUN`. The writer check skips unregistered candidates with missing creation time, exempts WebView2 baseline PIDs without checking creation identity, and can accept a substring or path prefix as test-profile proof. Treat unresolved identities as STOP and require the exact WebView2 data directory before snapshots or reconnect.
+- ChatGPT takes the residual writer-check blocker to the Owner before launch. See [Progress](PROGRESS.md) for the pinned card and evidence. M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## 2026-12-08 — Initial Owner-approved N-004 run-card correction and review (historical)
 
 - The Owner authorized one run-card correction and focused independent review with planning reconciliation under `Prompt/TPOS-N004-RUN-CARD-CORRECTION.md`. This replaced the earlier pending run-card disposition. The approved primary-account and supervised offline conditions remain in effect.
-- Claude returned `RUN_CARD_CORRECTED_READY_FOR_REVIEW`. Codex returned `RUN_CARD_REVIEW_BLOCKED`. Smoke runtime is `NOT_RUN`. Require successful normal exit and exact native provenance for both boots, refuse root reparse points and surface metadata lookup errors, and retain the owned process identities through each writer drain before snapshots and reconnect. ChatGPT takes these residuals to the Owner before launch. See [Progress](PROGRESS.md) for the hash and reports.
+- Claude returned `RUN_CARD_CORRECTED_READY_FOR_REVIEW`. Codex returned `RUN_CARD_REVIEW_BLOCKED`. Smoke runtime is `NOT_RUN`. Require successful normal exit and exact native provenance for both boots, refuse root reparse points and surface metadata lookup errors, and retain the owned process identities through each writer drain before snapshots and reconnect. That review routed those three findings to the Owner for the approved three-point correction recorded above. See [Progress](PROGRESS.md) for the hash and reports.
 - M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
 
 ## 2026-12-08 — Original N-004 app-level offline smoke disposition (historical review)
