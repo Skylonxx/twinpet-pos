@@ -1,6 +1,12 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — Candidate I source assessment complete (2026-12-09)
+## Current MP1 handoff — Candidate I-002A requests changes (2026-12-09)
+
+MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. Product Owner approval covered isolated I-002A (I1/I2) and its independent review. Codex returned `I002A_REQUEST_CHANGES`. See [Decisions](../DECISIONS.md), [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md).
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`, F-01/F-02 and I3/I4 remain `OPEN`, and I-002B / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain in force. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. Earlier handoffs below are historical.
+
+## Historical MP1 handoff — Candidate I source assessment complete (2026-12-09)
 
 MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. The Product Owner holds final authority. Candidate I verdict `CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED`. The [Owner decision](../DECISIONS.md) authorized the focused assessment. [Progress](../PROGRESS.md) records the source findings and [Next Action](NEXT_ACTION.md) carries the separate Owner decision. The N-004 startup/restart evidence remains closed with notes.
 

@@ -1,6 +1,10 @@
 # Next Action
 
-## Current MP1 next action — Candidate I implementation decision (2026-12-09)
+## Current MP1 next action — Route I-002A correction findings to ChatGPT (2026-12-09)
+
+**ChatGPT reviews the I-002A correction scope and existing authority for positive provisioning and safe Claim custody using the independent report.** Disposition `I002A_REQUEST_CHANGES`. See `Codex/TPOS-MP1-CAND-I-002A-IDENTITY-SEQUENCE-CODEX-REPORT.md`. The Owner has no testing steps. `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`, F-01/F-02 and I3/I4 remain `OPEN`, and I-002B / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain in force. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. Earlier next actions below are historical.
+
+## Historical MP1 next action — Candidate I implementation decision (2026-12-09)
 
 **The Product Owner decides whether to authorize one isolated Candidate I implementation packet with fail-closed handling for ambiguous identity or watermarks, a native scope fence at sale-intent commit, and replay bound to the original local identity.** The completed source assessment is `CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED`. See `Codex/TPOS-MP1-CAND-I-001-FOCUSED-SOURCE-ASSESSMENT-CODEX-REPORT.md`. The Owner has no testing steps. `ACTIVE_IMPLEMENTATION_PACKET=NONE`. Candidate I assessment is complete and implementation is `NOT AUTHORIZED`. M1 remains `NOT_PASS`, F-01/F-02 `OPEN`, and MP1.3 / MP2 / MP3 `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. Earlier next actions below are historical.
 

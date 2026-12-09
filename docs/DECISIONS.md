@@ -1,5 +1,11 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-12-09 — Owner-approved I-002A and independent review disposition
+
+- The Owner replied **“โอเคครับ อนุมัติ”** to ChatGPT's split-scope proposal, authorizing one isolated I-002A implementation and independent review with planning reconciliation. The approval superseded I-001's implementation hold only for I1/I2 and covered the existing reservation and checkout path. I3/I4, recovery-policy expansion, integration and release stayed outside the approval.
+- Codex returned `I002A_REQUEST_CHANGES`. Empty storage does not establish virgin custody, an unbound legacy value can seed the wrong identity, and Claim can resume from a settled watermark without proving custody of prior reservations. The candidate also fails valid provisioning and cache/context cases. No new risk acceptance was made. See `Codex/TPOS-MP1-CAND-I-002A-IDENTITY-SEQUENCE-CODEX-REPORT.md` and [Progress](PROGRESS.md).
+- `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`, F-01/F-02 and I3/I4 remain `OPEN`, and I-002B / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain in force. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. See [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-09 — Owner-approved Candidate I focused source assessment
 
 - The Owner approved **“อนุมัติเริ่ม Candidate I — Device Identity & Sequence Safety (Focused Source Assessment)”** in `Prompt/TPOS-MP1-CAND-I-001-FOCUSED-SOURCE-ASSESSMENT-CODEX.md`. This authority covered read-only source assessment and planning reconciliation. Implementation, build and runtime remain outside the packet.

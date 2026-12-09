@@ -1,6 +1,12 @@
 # Current Work Packet
 
-## Current MP1 disposition — Candidate I-001 read-only assessment complete (2026-12-09)
+## Current MP1 disposition — Candidate I-002A review complete (2026-12-09)
+
+`I002A_REQUEST_CHANGES` for the Owner-approved isolated I1/I2 packet. The review verified the baseline, N pair and six-file delta, and identified material provisioning, ownership/watermark and late-context defects. The candidate stays isolated for ChatGPT's correction assessment. See `Codex/TPOS-MP1-CAND-I-002A-IDENTITY-SEQUENCE-CODEX-REPORT.md` and [Progress](../PROGRESS.md).
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`, F-01/F-02 and I3/I4 remain `OPEN`, and I-002B / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain in force. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`.
+
+## Historical MP1 disposition — Candidate I-001 read-only assessment complete (2026-12-09)
 
 `CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED`. Scope MP1-P01 I1–I4 and only the directly coupled device identity, watermark, checkout and native journal paths. Candidate I-001 found source-level reuse and stale scope risks and an unproven local retry path. It delivered a bounded implementation proposal for the Owner's separate decision. The review executed no tests. See `Codex/TPOS-MP1-CAND-I-001-FOCUSED-SOURCE-ASSESSMENT-CODEX-REPORT.md` and [Progress](../PROGRESS.md). No N-004 runtime was reopened.
 

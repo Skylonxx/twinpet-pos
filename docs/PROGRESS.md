@@ -1,5 +1,11 @@
 # Twinpet POS — Progress / Evidence Register (MP0 DRAFT)
 
+## 2026-12-09 — Candidate I-002A independent focused review complete
+
+- `I002A_REQUEST_CHANGES`. Codex verified isolated product baseline `f034301c46dd9e08190f869cc85dbb140ac28a3c`, both accepted N hashes and the exact six-file I-002A delta. Healthy checkout reserves a canonical tuple locally, while provisioning, legacy evidence binding, Claim custody and lifecycle fencing still fail the scoped contract.
+- Retained developer evidence reports 491/491 frontend tests, a type-check exit of 0, and 11 detected mutations. The baseline record contains two failed tests. The wider selection and repeated mutation runs are recorded as deviations. Codex verified the retained evidence and did not rerun tests. Native issuance runtime and full-host/native offline certification were not run. See `Codex/TPOS-MP1-CAND-I-002A-IDENTITY-SEQUENCE-CODEX-REPORT.md`.
+- `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`, F-01/F-02 and I3/I4 remain `OPEN`, and I-002B / MP1.3 / MP2 / MP3 are `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF remain in force. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. See [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-09 — Candidate I focused source assessment complete
 
 - `CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED` under MP1-P01 I1–I4. The read-only review verified original baseline `f034301c46dd9e08190f869cc85dbb140ac28a3c`, the accepted N-004 native pair, selected Stage056 identity paths against their manifest and the pinned 061 patch. Stage056 provides stricter identity and sequence checks and JS scope guards. Patch 061 addresses the blank import marker only. Neither supplies an enforced checkout fence at the final native journal commit on the accepted N-004 pair.
