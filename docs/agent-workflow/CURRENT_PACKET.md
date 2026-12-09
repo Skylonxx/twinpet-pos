@@ -1,6 +1,12 @@
 # Current Work Packet
 
-## Current MP1 disposition — N-004 startup and committed restart evidence closed (2026-12-09)
+## Current MP1 disposition — Candidate I-001 read-only assessment complete (2026-12-09)
+
+`CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED`. Scope MP1-P01 I1–I4 and only the directly coupled device identity, watermark, checkout and native journal paths. Candidate I-001 found source-level reuse and stale scope risks and an unproven local retry path. It delivered a bounded implementation proposal for the Owner's separate decision. The review executed no tests. See `Codex/TPOS-MP1-CAND-I-001-FOCUSED-SOURCE-ASSESSMENT-CODEX-REPORT.md` and [Progress](../PROGRESS.md). No N-004 runtime was reopened.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. Candidate I assessment is complete and implementation is `NOT AUTHORIZED`. M1 remains `NOT_PASS`, F-01/F-02 `OPEN`, and MP1.3 / MP2 / MP3 `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## Historical MP1 disposition — N-004 startup and committed restart evidence closed (2026-12-09)
 
 `ACTIVE_IMPLEMENTATION_PACKET=NONE`. Verdict `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` for the already executed `run-20261209-175853`. The [Owner decision](../DECISIONS.md) accepts the observed floor-writer difference and WebView2 egress uncertainty for this evidence only. The startup/restart path met the remaining isolated GUI, native manifest, device, floor, normal exit and custody criteria. The original `N004_AUTOMATED_SMOKE_FAIL` and raw failures remain historical. Loaded-WebView offline simulation `OBSERVED_PASS`. Full-host/native offline certification `NOT_RUN`. The archived manual IndexedDB failure remains unresolved. This packet has no further run or Owner testing task. See [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md).
 

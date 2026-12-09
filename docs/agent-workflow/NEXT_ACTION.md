@@ -1,6 +1,10 @@
 # Next Action
 
-## Current MP1 next action — Assess the next MasterPlan dependency (2026-12-09)
+## Current MP1 next action — Candidate I implementation decision (2026-12-09)
+
+**The Product Owner decides whether to authorize one isolated Candidate I implementation packet with fail-closed handling for ambiguous identity or watermarks, a native scope fence at sale-intent commit, and replay bound to the original local identity.** The completed source assessment is `CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED`. See `Codex/TPOS-MP1-CAND-I-001-FOCUSED-SOURCE-ASSESSMENT-CODEX-REPORT.md`. The Owner has no testing steps. `ACTIVE_IMPLEMENTATION_PACKET=NONE`. Candidate I assessment is complete and implementation is `NOT AUTHORIZED`. M1 remains `NOT_PASS`, F-01/F-02 `OPEN`, and MP1.3 / MP2 / MP3 `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. Earlier next actions below are historical.
+
+## Historical MP1 next action — Assess the next MasterPlan dependency (2026-12-09)
 
 **ChatGPT assesses the next MasterPlan dependency and brings a separate proposal to the Product Owner.** N-004 startup/restart evidence is closed as `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES`. The prior failure and residuals remain in [Progress](../PROGRESS.md) and `Codex/TPOS-N004-AUTOMATED-SMOKE-FINAL-DISPOSITION-CODEX-REPORT.md`. No new implementation or test has been selected. `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`, F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply outside the scoped N-004 dispositions. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. Earlier next actions below are historical.
 

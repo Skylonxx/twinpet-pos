@@ -1,6 +1,12 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
-## 2026-12-09 — Owner disposition of existing N-004 startup/restart evidence
+## 2026-12-09 — Owner-approved Candidate I focused source assessment
+
+- The Owner approved **“อนุมัติเริ่ม Candidate I — Device Identity & Sequence Safety (Focused Source Assessment)”** in `Prompt/TPOS-MP1-CAND-I-001-FOCUSED-SOURCE-ASSESSMENT-CODEX.md`. This authority covered read-only source assessment and planning reconciliation. Implementation, build and runtime remain outside the packet.
+- Independent verdict `CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED`. Source evidence identifies unchecked cache/native identity pairing, permissive watermark reset and Claim behavior, stale checkout scope, and a best-effort journal after submit. The recommendation is to fail closed when identity or the prior watermark cannot be proven, keep committed bill identity immutable through local retry, and enforce scope at durable commit. Existing recovery policy stays in force. See [Progress](PROGRESS.md) and [Next Action](agent-workflow/NEXT_ACTION.md).
+- N-004 startup/restart remains closed `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES`. `ACTIVE_IMPLEMENTATION_PACKET=NONE`. Candidate I assessment is complete and implementation is `NOT AUTHORIZED`. M1 remains `NOT_PASS`, F-01/F-02 `OPEN`, and MP1.3 / MP2 / MP3 `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## 2026-12-09 — Owner disposition of existing N-004 startup/restart evidence (historical handoff)
 
 - The Owner answered **“อนุมัติ”** to accepting the observed floor-writer difference and the remaining WebView2 egress uncertainty solely for the already executed N-004 Startup/Restart smoke. The authority is recorded in `Prompt/TPOS-N004-AUTOMATED-SMOKE-FINAL-DISPOSITION-CODEX.md`. The historical verdict `N004_AUTOMATED_SMOKE_FAIL` stays in force for the original writer and identical-floor checks. Under the adjusted criteria, the independent verdict is `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` for `run-20261209-175853`.
 - The Owner accepted the exact observed writer values `0.1.12` after fresh commit and `n004test-f034301c46d` after restart, and the resulting floor-hash difference. Numeric floor 2, exact native stderr provenance, committed epoch, canonical identity, and production separation remain required. Product writer consistency is deferred. Two direct WebView2 TCP/443 connections to `40.104.72.50` had unverified service and payload. Full egress containment remains unproven and this disposition grants no further runtime under the setup.

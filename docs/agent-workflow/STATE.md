@@ -1,6 +1,12 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — N-004 startup/restart evidence accepted with notes (2026-12-09)
+## Current MP1 handoff — Candidate I source assessment complete (2026-12-09)
+
+MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. The Product Owner holds final authority. Candidate I verdict `CAND_I_SOURCE_ASSESSMENT_COMPLETE_CHANGE_REQUIRED`. The [Owner decision](../DECISIONS.md) authorized the focused assessment. [Progress](../PROGRESS.md) records the source findings and [Next Action](NEXT_ACTION.md) carries the separate Owner decision. The N-004 startup/restart evidence remains closed with notes.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. Candidate I assessment is complete and implementation is `NOT AUTHORIZED`. M1 remains `NOT_PASS`, F-01/F-02 `OPEN`, and MP1.3 / MP2 / MP3 `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. Earlier handoffs below are historical.
+
+## Historical MP1 handoff — N-004 startup/restart evidence accepted with notes (2026-12-09)
 
 MP1 remains **Preserve / Integrate known-good UAT**. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority. The isolated N-004 startup and same-data committed restart evidence is closed as `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` under the [Owner disposition](../DECISIONS.md). The original `N004_AUTOMATED_SMOKE_FAIL` is historical. Writer inconsistency, unverified direct WebView2 egress and the manual IndexedDB failure are retained in [Progress](../PROGRESS.md). Loaded-WebView offline simulation `OBSERVED_PASS`. Full-host/native offline certification `NOT_RUN`.
 
