@@ -1,6 +1,10 @@
 # Next Action
 
-## Current MP1 next action — N-004 findings for Owner decision (2026-12-09)
+## Current MP1 next action — Assess the next MasterPlan dependency (2026-12-09)
+
+**ChatGPT assesses the next MasterPlan dependency and brings a separate proposal to the Product Owner.** N-004 startup/restart evidence is closed as `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES`. The prior failure and residuals remain in [Progress](../PROGRESS.md) and `Codex/TPOS-N004-AUTOMATED-SMOKE-FINAL-DISPOSITION-CODEX-REPORT.md`. No new implementation or test has been selected. `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`, F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply outside the scoped N-004 dispositions. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. Earlier next actions below are historical.
+
+## Historical MP1 next action — N-004 findings for Owner decision (2026-12-09)
 
 **ChatGPT routes the independent report to the Product Owner for one scoped N-004 disposition on the native floor writer contract and acceptable WebView2 egress containment before any further runtime.** The evidence and exact failed checks are in [Progress](../PROGRESS.md) and `Codex/TPOS-N004-AUTOMATED-WEBVIEW-CODEX-REPORT.md`. The automated smoke ran and failed acceptance. Loaded-WebView offline simulation `OBSERVED_PASS`. Full-host/native offline certification `NOT_RUN`. The Owner has no manual testing steps.
 

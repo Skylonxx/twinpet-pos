@@ -1,6 +1,12 @@
 # Current Work Packet
 
-## Current MP1 packet — N-004 automated WebView smoke review complete (2026-12-09)
+## Current MP1 disposition — N-004 startup and committed restart evidence closed (2026-12-09)
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. Verdict `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` for the already executed `run-20261209-175853`. The [Owner decision](../DECISIONS.md) accepts the observed floor-writer difference and WebView2 egress uncertainty for this evidence only. The startup/restart path met the remaining isolated GUI, native manifest, device, floor, normal exit and custody criteria. The original `N004_AUTOMATED_SMOKE_FAIL` and raw failures remain historical. Loaded-WebView offline simulation `OBSERVED_PASS`. Full-host/native offline certification `NOT_RUN`. The archived manual IndexedDB failure remains unresolved. This packet has no further run or Owner testing task. See [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md).
+
+M1 remains `NOT_PASS`, F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply outside the scoped N-004 dispositions. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## Historical MP1 packet — N-004 automated WebView smoke review under original criteria (2026-12-09)
 
 `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) govern MP1/M1. The [Owner disposition](../DECISIONS.md) replaced the manual smoke with host-online automation and retained the existing product acceptance. Earlier packet records below are historical.
 

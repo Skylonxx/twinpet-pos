@@ -1,6 +1,12 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — N-004 automated WebView smoke failed (2026-12-09)
+## Current MP1 handoff — N-004 startup/restart evidence accepted with notes (2026-12-09)
+
+MP1 remains **Preserve / Integrate known-good UAT**. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority. The isolated N-004 startup and same-data committed restart evidence is closed as `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` under the [Owner disposition](../DECISIONS.md). The original `N004_AUTOMATED_SMOKE_FAIL` is historical. Writer inconsistency, unverified direct WebView2 egress and the manual IndexedDB failure are retained in [Progress](../PROGRESS.md). Loaded-WebView offline simulation `OBSERVED_PASS`. Full-host/native offline certification `NOT_RUN`.
+
+M1 remains `NOT_PASS`, F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF continue to apply outside the scoped N-004 dispositions. Guardian N-002 and the N-004 Remote Launcher remain on HOLD. See [Next Action](NEXT_ACTION.md). Earlier handoffs below are historical.
+
+## Historical MP1 handoff — N-004 automated WebView smoke failed original acceptance (2026-12-09)
 
 MP1 remains **Preserve / Integrate known-good UAT**. M0 has a scoped read-only handoff with formal phase selection pending. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority under the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier sections below are historical.
 
