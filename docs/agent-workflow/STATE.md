@@ -1,6 +1,14 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — N-004 manual offline smoke ready for Owner (2026-12-08)
+## Current MP1 handoff — N-004 automated WebView smoke failed (2026-12-09)
+
+MP1 remains **Preserve / Integrate known-good UAT**. M0 has a scoped read-only handoff with formal phase selection pending. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority under the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier sections below are historical.
+
+Verdict `N004_AUTOMATED_SMOKE_FAIL`. Two real boots committed the same epoch and device ID and exited normally. The first boot wrote the package version to the floor and restart wrote the provenance build ID. The recorded direct WebView2 egress is unresolved. WebView offline simulation `OBSERVED_PASS` on both loaded sessions. Full-host/native offline certification `NOT_RUN`. The Owner's host-online automated method supersedes the abandoned manual handoff. See [Decisions](../DECISIONS.md), [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md).
+
+M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply with the scoped N-004 method and capacity dispositions. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## Historical MP1 handoff — N-004 manual offline smoke ready for Owner (2026-12-08)
 
 MP1 remains **Preserve / Integrate known-good UAT**. M0 has a scoped read-only handoff with formal phase selection pending. The live gate is `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION`, `SEC001_OVERALL_STATUS=CLOSED` and `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The Product Owner holds final authority under the [Authority Matrix](AUTHORITY_MATRIX.md). Earlier sections below are historical.
 

@@ -1,6 +1,14 @@
 # Current Work Packet
 
-## Current MP1 handoff — N-004 Owner-supervised manual offline smoke (2026-12-08)
+## Current MP1 packet — N-004 automated WebView smoke review complete (2026-12-09)
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) govern MP1/M1. The [Owner disposition](../DECISIONS.md) replaced the manual smoke with host-online automation and retained the existing product acceptance. Earlier packet records below are historical.
+
+`N004_AUTOMATED_SMOKE_FAIL`. The pinned isolated run `run-20261209-175853` completed two real GUI/WebView2 boots. The native floor writer and same-floor checks failed. WebView offline simulation `OBSERVED_PASS` on both loaded sessions. Full-host/native offline certification `NOT_RUN`. Two direct WebView2 TCP/443 connections left containment incomplete. The Owner's manual run ended at F12 and its evidence is archived. No Owner testing task remains. See [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md).
+
+M1 remains `NOT_PASS`, project F-01/F-02 remain `OPEN`, and Candidate I / MP1.3 / MP2 / MP3 remain `NOT AUTHORIZED`. Offline First, Policy A, RISK-008 and Gate-OFF apply with the scoped N-004 method and capacity dispositions. Guardian N-002 and the N-004 Remote Launcher remain on HOLD.
+
+## Historical MP1 handoff — N-004 Owner-supervised manual offline smoke (2026-12-08)
 
 `ACTIVE_IMPLEMENTATION_PACKET=NONE`. The [Master Plan §3](../MASTER-PLAN.md#3-critical-path-proposed) and [Gantt](../planning/MASTER-PLAN-GANTT.md) govern MP1/M1. The [Owner disposition](../DECISIONS.md) authorizes the existing startup and committed-restart smoke with manual process observations. Earlier packet records below are historical.
 
