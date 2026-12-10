@@ -1,5 +1,12 @@
 # Twinpet POS — Progress / Evidence Register (MP0 DRAFT)
 
+## 2026-12-10 ? Candidate I-002A-R1 independent focused review complete
+
+- `I002A_R1_REQUEST_CHANGES`. Codex independently rehashed both accepted N inputs, reconstructed the original six-file delta and the seven-file R1 increment, and verified the final four production and four test files against baseline plus the N pair. The candidate remains isolated.
+- The saved R1 Vitest run passed 278/278 across five selected files, including the unchanged direct checkout caller test, and the TypeScript check exited 0. Codex inspected the saved assertions and ran no new tests. Native issuance and full-host/native offline certification remain `NOT_RUN`. The original baseline 383/385 with two failures, original 491/491 and prior test-scope deviations remain retained.
+- Native boot publishes a restored ID next to an unbound counter, creating a misleading pair for later readers. Web boot removes or replaces the orphan label. Separately the review found a key-presence gap in empty-store detection and post-await mutations after the live-context checks. See `Codex/TPOS-MP1-CAND-I-002A-R1-FOCUSED-CORRECTION-CODEX-REPORT.md` for the A1?A4 matrix and the reachable Settings refusal.
+- `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02 and I3/I4 remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Server exactly-once settlement remains open. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. See [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-09 — Candidate I-002A independent focused review complete
 
 - `I002A_REQUEST_CHANGES`. Codex verified isolated product baseline `f034301c46dd9e08190f869cc85dbb140ac28a3c`, both accepted N hashes and the exact six-file I-002A delta. Healthy checkout reserves a canonical tuple locally, while provisioning, legacy evidence binding, Claim custody and lifecycle fencing still fail the scoped contract.

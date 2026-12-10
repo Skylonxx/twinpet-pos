@@ -1,5 +1,13 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-12-10 ? Owner-approved I-002A-R1 policy and independent review disposition
+
+- The Owner replied **?????????** to the R1 proposal. This authorized the isolated A1?A4 correction, independent review and this planning reconciliation. The decision superseded the I-002A hold for this correction only.
+- Identity-only first provisioning may assign a **new** random ID and atomically seed zero when all relevant identity, sequence and label stores are readable and genuinely trace-free. The Owner accepts that complete historical loss can look identical to a clean install. The policy supplies no historical custody proof or guarantee against collision or historical duplicate bills. Unreadable stores, partial traces and missing old watermarks still require refusal.
+- Claim may refresh only a current canonical ID with verified custody and an intact bound watermark under verified live context. A settled server watermark or branch match cannot establish lost reservations or justify reuse, repair or reassignment. The existing Settings Claim refuses unsupported recovery.
+- Codex returned `I002A_R1_REQUEST_CHANGES`. Native boot can attach a preserved orphan counter to the restored ID, and web restore deletes an unowned label. The review also found a stored-value presence gap and writes after lifecycle checks. The earlier `I002A_REQUEST_CHANGES` and original failed test records remain historical. See `Codex/TPOS-MP1-CAND-I-002A-R1-FOCUSED-CORRECTION-CODEX-REPORT.md` and [Progress](PROGRESS.md).
+- `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02 and I3/I4 remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Server exactly-once settlement remains open. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. See [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-09 — Owner-approved I-002A and independent review disposition
 
 - The Owner replied **“โอเคครับ อนุมัติ”** to ChatGPT's split-scope proposal, authorizing one isolated I-002A implementation and independent review with planning reconciliation. The approval superseded I-001's implementation hold only for I1/I2 and covered the existing reservation and checkout path. I3/I4, recovery-policy expansion, integration and release stayed outside the approval.
