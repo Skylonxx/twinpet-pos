@@ -1,5 +1,12 @@
 # Current Work Packet
 
+## MP1 I-002B independent GUI defect retest ? partial (2026-12-10)
+
+Owner approval ????????? covers the three observed defects and independent synthetic UAT. Codex verdict `I002B_GUI_DEFECT_FIX_PARTIAL_OR_BLOCKED`: original receipt 07RC1YQ8-1 became confirmed in retained profile and remained so after tab reopening, without retry; one new GUI cash sale Z4PFTCQ2-1 settled with one order, payment, item and stock movement and stock 4 ? 3. Fresh one-sale shift closed with correct 1,040 THB drawer and zero variance; the earlier multi-device shift recorded 80 THB net cash sales instead of the server-observed 240 THB, a material limitation requiring decision. Initial receipt print produced a correct browser preview; physical printing NOT_RUN. History receipt reprint remains BLOCKED_DEPLOYMENT (getOrderReceipt absent / HTTP 404 in Claude evidence; independent GUI error). No deployment. Focused 207/207 tests passed; independent build failed before compilation because copied work lacks Git metadata, and prebuild generated ignored config artifacts as disclosed in Codex report. Full hunk/security review remains incomplete. See `TPOS-MP1-CAND-I-002B-GUI-UAT-OBSERVED-DEFECT-FIX-CODEX-REPORT.md` for exact evidence and limits.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`; M1 `NOT_PASS`; F-01/F-02, I3/I4, applicable RISK-007 and generic server exactly-once settlement OPEN. I-002A/N004 original scopes unchanged; broader I-002B I3/I4 implementation, MP1.3, MP2 and MP3 NOT AUTHORIZED. Claim/Recovery deferred; Guardian/Remote Launcher HOLD; Offline First, Gate-OFF and Policy A/RISK-008 unchanged; fixed agent disk gates remain withdrawn. Next: ChatGPT assesses the smallest history-print deployment and multi-device shift-total decisions. No Owner manual test or automatic implementation.
+
+
 ## MP1 I-002B GUI UAT observed defect fix — partial, pending Codex (2026-12-10)
 
 Owner approval “อนุมัติ” (2026-12-10) authorizes a Core POS First fix of exactly the three defects observed in the existing UAT GUI checkout; it does not authorize the proposed 21-file I3/I4 redesign. Old baseline: I-002A candidate f034301c46dd9e08190f869cc85dbb140ac28a3c plus 10 closure changes (10/10 inventory, 22/22 closure evidence, cumulative diff 1b554c2a…bdb1), re-verified unchanged. New patch identity: application patch SHA-256 730e0f6f67096fa84fd38d1017363aaf5c38a37698fcf8ba0dcdcdb27d7cf216 (11 modified + 4 new source/test files), held in D:\Twinpet-POS\TPOS-MP1-CAND-I-002B-GUI-UAT-Observed-Defect-Fix; not committed, pushed or deployed.
