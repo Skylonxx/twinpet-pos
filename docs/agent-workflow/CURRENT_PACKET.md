@@ -1,6 +1,14 @@
 # Current Work Packet
 
-## Current MP1 disposition — Candidate I-002A-R2 review complete (2026-12-10)
+## Current MP1 disposition — I-002A scoped closure complete (2026-12-10)
+
+`I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES`. The candidate stays isolated. Old-ID and same-ID Claim and the direct write helper refuse unconditionally. Boot cache publication checks the full current snapshot after the local durable read or commit. The allocator, first-provision policy and live-context advisory reconcile are retained.
+
+Saved focused synthetic tests and TypeScript passed. Real native issuance and core cashier workflow evidence remain `NOT_RUN`. The Settings Claim confirmation ends in the existing failure toast. Legacy IDs without a trusted watermark still cannot issue. See `Codex/TPOS-MP1-CAND-I-002A-SCOPE-SIMPLIFICATION-CLOSURE-CODEX-REPORT.md` and [Next Action](NEXT_ACTION.md).
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3 (native final checkout commit fence), I4 (journal-first custody/retry), RISK-007 where applicable and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`.
+
+## Historical MP1 disposition — Candidate I-002A-R2 review complete (2026-12-10)
 
 `I002A_R2_REQUEST_CHANGES`. The R2 candidate remains isolated. The same-ID Claim transaction checks canonical custody, but its postcommit cache publication can overwrite a cached ID that has observably changed or disappeared while the transaction was pending. The existing Settings old-ID Claim refuses before target reads or writes. See `Codex/TPOS-MP1-CAND-I-002A-R2-FINAL-BOUNDED-CORRECTION-CODEX-REPORT.md`.
 

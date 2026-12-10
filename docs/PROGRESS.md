@@ -1,5 +1,17 @@
 # Twinpet POS — Progress / Evidence Register (MP0 DRAFT)
 
+## 2026-12-10 — I-002A scoped independent closure
+
+`I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES`. Codex verified the detached baseline, accepted native file pair, exact R2 source and test pins, four-file closure increment, cumulative candidate diff and retained checksums. R2 REQUEST_CHANGES remains historical.
+
+Both Claim entry points refuse before storage or registry access. Native and web boot preserve a visibly changed or unreadable ID, counter or label before cache publication. The web first-provision commit stays durable when publication is refused. The local allocator, bound import, ordinary registration and rename, and advisory background reconcile are retained.
+
+Saved developer evidence records **249/249** focused synthetic tests (202 allocator, 47 registry) and one TypeScript check, both exit 0. Codex reviewed the source and logs without rerunning them. Native issuance, core cashier workflows, build and expanded suites remain `NOT_RUN`. Known legacy IDs without a trusted watermark can reach issuance refusal after an upgrade, including devices with no recorded first sale.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3 (native final checkout commit fence), I4 (journal-first custody/retry), RISK-007 where applicable and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`.
+
+Evidence `D:/Twinpet-POS/TPOS-MP1-CAND-I-002A-Implementation/evidence-closure/` and independent report `Codex/TPOS-MP1-CAND-I-002A-SCOPE-SIMPLIFICATION-CLOSURE-CODEX-REPORT.md`.
+
 ## 2026-12-10 — Candidate I-002A-R2 final bounded independent review complete
 
 - `I002A_R2_REQUEST_CHANGES`. Codex verified the detached baseline, accepted N pair, original and R1 evidence inventories, and the four-file R2 increment. Two production and two test files changed within the allowlists. All other candidate paths match R1.

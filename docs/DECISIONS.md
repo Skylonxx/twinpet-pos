@@ -1,5 +1,17 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-12-10 — Owner-approved Core POS First and isolated I-002A closure
+
+Owner approval “อนุมัติ” on 2026-12-10 puts **Core POS First** for MP1. Prioritize correct sales and payments, offline sales without lost or duplicate bills, stock and sync correctness, ordinary shifts and receipt printing. The decision supersedes the R2 hold only for this bounded closure. It retains sales and data-safety requirements.
+
+**Deferred Claim and recovery.** Old-device Claim, same-ID Claim refresh and optional recovery tooling are deferred. In the isolated I-002A candidate, Settings still offers the Claim action and confirmation ends in the existing failure toast. Ambiguous identity or an unproven watermark continues to block issuance. Resume recovery work only after core POS operational evidence is complete and the Owner separately approves the recovery scope.
+
+Isolated I-002A disposition `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES` covers source and synthetic tests. `I002A_R2_REQUEST_CHANGES` remains historical. Native issuance and real payment, stock, receipt and shift workflows remain `NOT_RUN`. Existing M1/M2/M3 acceptance criteria still apply. Disabling Claim contains the R2 stale-Claim write. The boot restore check preserves observable changed or unreadable cache evidence before publication. The identity-only fresh policy still requires readable, trace-free stores. Total prior loss can resemble a new installation.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3 (native final checkout commit fence), I4 (journal-first custody/retry), RISK-007 where applicable and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`.
+
+Independent report `Codex/TPOS-MP1-CAND-I-002A-SCOPE-SIMPLIFICATION-CLOSURE-CODEX-REPORT.md`. See [Progress](PROGRESS.md) and [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-10 — Owner-approved I-002A-R2 policy and final bounded review
 
 - The Owner answered **“อนุมัติ”** to one final bounded R2 correction, one independent review and planning reconciliation. The Owner permitted use of the existing startup failure when cache restore would attach orphan evidence to an ID or overwrite it. The cache and durable records must remain intact on that refusal. This authority covered A1 key presence, A2 orphan preservation and A4 post-await writes.

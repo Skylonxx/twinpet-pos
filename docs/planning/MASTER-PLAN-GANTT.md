@@ -1,5 +1,15 @@
 # Twinpet POS — Master Plan Dependencies (MP0 DRAFT)
 
+## 2026-12-10 — Core POS First within MP1
+
+Owner approval “อนุมัติ” on 2026-12-10 puts **Core POS First** for MP1. Prioritize correct sales and payments, offline sales without lost or duplicate bills, stock and sync correctness, ordinary shifts and receipt printing.
+
+**Deferred Claim and recovery.** Old-device Claim, same-ID Claim refresh and optional recovery tooling are deferred. In the isolated I-002A candidate, Settings still offers the Claim action and confirmation ends in the existing failure toast. Ambiguous identity or an unproven watermark continues to block issuance. Resume recovery work only after core POS operational evidence is complete and the Owner separately approves the recovery scope.
+
+Isolated I-002A disposition `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES` covers source and synthetic tests. `I002A_R2_REQUEST_CHANGES` remains historical. Native issuance and real payment, stock, receipt and shift workflows remain `NOT_RUN`. Existing M1/M2/M3 acceptance criteria still apply.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3 (native final checkout commit fence), I4 (journal-first custody/retry), RISK-007 where applicable and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`.
+
 ## 2026-12-03 — CURRENT: Remote-compatible launcher incomplete; Claude implementation handoff
 
 Codex remote report BLOCKED, diagnostic BAT/PS1 only, runtime NOT_RUN. Lab Session 6 disconnected; loaded temporary profile C:/Users/TEMP, separate unloaded lab profile, fresh D access untested. C 6.26 GiB, D 984950542336 B; 5180 free at observation. Pinned EXE 83A74A094889DA4CA2985558C5D5722725551A355CCFE5B49C98ED19CE653C8E and three-path status matched per report. One exact app+lab SID non-loopback IPv4/IPv6 Block probe created, ActiveStore filters verified, removed; zero remaining probe rules. No effective denial, Node/WebView checks, proxy deny, setup/cleanup scripts or actual GUI. Do not run old launcher to bypass containment. No source/build/live data/network outage.

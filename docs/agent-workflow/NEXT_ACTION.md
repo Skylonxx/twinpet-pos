@@ -1,6 +1,14 @@
 # Next Action
 
-## Current MP1 next action — Route the final R2 blocker to ChatGPT (2026-12-10)
+## Current MP1 next action — Assess the smallest sales-critical I3/I4 dependency (2026-12-10)
+
+**ChatGPT evaluates the smallest sales-critical dependency between I3 and I4 and brings a separate proposal to the Owner.** Include the upgrade constraint that a legacy terminal with a known ID and no trusted watermark can refuse its first sale. The packet ends here with the candidate isolated. No automatic R3 or Owner testing step.
+
+Scoped source/test disposition `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES`. Separately deferred Claim/recovery can resume only after core POS operational evidence is complete and the Owner separately approves its scope. See `Codex/TPOS-MP1-CAND-I-002A-SCOPE-SIMPLIFICATION-CLOSURE-CODEX-REPORT.md` and [Decisions](../DECISIONS.md).
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3 (native final checkout commit fence), I4 (journal-first custody/retry), RISK-007 where applicable and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`.
+
+## Historical MP1 next action — Route the final R2 blocker to ChatGPT (2026-12-10)
 
 **ChatGPT reassesses the overall approach and the same-ID Claim cache publication before any further work.** After the durable refresh, the helper can overwrite a visibly changed or missing cached ID and make the later registry check see the old ID again. See `Codex/TPOS-MP1-CAND-I-002A-R2-FINAL-BOUNDED-CORRECTION-CODEX-REPORT.md`. There is no automatic R3 and the Owner has no testing steps.
 
