@@ -1,6 +1,14 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — Core POS First and scoped I-002A closure (2026-12-10)
+## Current MP1 handoff — I-002B design complete (2026-12-10)
+
+MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. The Owner answered **“อนุมัติ”** on 2026-12-10 for one Core POS First I-002B design-only assessment and planning reconciliation. Codex returned `I002B_MINIMUM_DESIGN_READY_FOR_OWNER_DECISION`.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4, applicable RISK-007 and server exactly-once settlement remain `OPEN`. I-002B implementation, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. I-002A retains `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES` and N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in their original scopes. Real native issuance and full-host/native offline certification remain `NOT_RUN`. Guardian and Remote Launcher remain on HOLD. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Claim and optional Recovery remain deferred until core POS operational evidence is complete and the Owner separately approves recovery scope.
+
+See [Decisions](../DECISIONS.md), [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md).
+
+## Historical MP1 handoff — Core POS First and scoped I-002A closure (2026-12-10)
 
 MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. The Owner approved (“อนุมัติ”) Core POS First and deferral of optional Claim and recovery. Codex returned `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES` for the isolated source/test scope. See [Decisions](../DECISIONS.md), [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md).
 

@@ -1,6 +1,16 @@
 # Current Work Packet
 
-## Current MP1 disposition — I-002A scoped closure complete (2026-12-10)
+## Current MP1 disposition — I-002B design-only assessment complete (2026-12-10)
+
+`I002B_MINIMUM_DESIGN_READY_FOR_OWNER_DECISION`. The recommended native slice makes the existing sale journal the durable local acceptance point and places an ordinary-sale scope fence at the journal COMMIT. It keeps the accepted allocator, receipt and Firestore transport and reuses the existing sale-intent sync channel for immutable same-key retry. Its shift-close admission check prevents closing on a drawer that omits a committed sale. The operation awaits local custody without waiting for a server or stock acknowledgement.
+
+Before implementation the Owner must separately approve the bounded pending-sale retention fields and terminal stripping policy, and approve the controlled-use gate for legacy terminals without a trusted watermark. Ambiguous legacy IDs stay blocked and preserved. An intended deployment that includes those terminals requires a separate safe compatibility decision. Server-side settlement and controlled native cashier evidence remain separate gates.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4, applicable RISK-007 and server exactly-once settlement remain `OPEN`. I-002B implementation, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. I-002A retains `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES` and N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in their original scopes. Real native issuance and full-host/native offline certification remain `NOT_RUN`. Guardian and Remote Launcher remain on HOLD. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Claim and optional Recovery remain deferred until core POS operational evidence is complete and the Owner separately approves recovery scope.
+
+See `Codex/TPOS-MP1-CAND-I-002B-CORE-CHECKOUT-SAFETY-MINIMUM-DESIGN-CODEX-REPORT.md` and [Next Action](NEXT_ACTION.md).
+
+## Historical MP1 disposition — I-002A scoped closure complete (2026-12-10)
 
 `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES`. The candidate stays isolated. Old-ID and same-ID Claim and the direct write helper refuse unconditionally. Boot cache publication checks the full current snapshot after the local durable read or commit. The allocator, first-provision policy and live-context advisory reconcile are retained.
 

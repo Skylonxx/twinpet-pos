@@ -1,6 +1,14 @@
 # Next Action
 
-## Current MP1 next action — Assess the smallest sales-critical I3/I4 dependency (2026-12-10)
+## Current MP1 next action — Review the minimum I-002B proposal (2026-12-10)
+
+**ChatGPT reviews this one native I3/I4 implementation scope and brings a separate decision to the Owner.** The proposal must include the pending-sale retention policy, the legacy terminal upgrade gate and the unchanged operational and settlement gates.
+
+Design disposition `I002B_MINIMUM_DESIGN_READY_FOR_OWNER_DECISION`. See `Codex/TPOS-MP1-CAND-I-002B-CORE-CHECKOUT-SAFETY-MINIMUM-DESIGN-CODEX-REPORT.md` and [Decisions](../DECISIONS.md).
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4, applicable RISK-007 and server exactly-once settlement remain `OPEN`. I-002B implementation, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. I-002A retains `I002A_SCOPE_CLOSURE_ACCEPTED_WITH_NOTES` and N-004 retains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in their original scopes. Real native issuance and full-host/native offline certification remain `NOT_RUN`. Guardian and Remote Launcher remain on HOLD. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Claim and optional Recovery remain deferred until core POS operational evidence is complete and the Owner separately approves recovery scope.
+
+## Historical MP1 next action — Assess the smallest sales-critical I3/I4 dependency (2026-12-10)
 
 **ChatGPT evaluates the smallest sales-critical dependency between I3 and I4 and brings a separate proposal to the Owner.** Include the upgrade constraint that a legacy terminal with a known ID and no trusted watermark can refuse its first sale. The packet ends here with the candidate isolated. No automatic R3 or Owner testing step.
 
