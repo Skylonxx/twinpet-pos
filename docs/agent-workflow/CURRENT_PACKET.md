@@ -1,6 +1,12 @@
 # Current Work Packet
 
-## Current MP1 disposition ? Candidate I-002A-R1 review complete (2026-12-10)
+## Current MP1 disposition — Candidate I-002A-R2 review complete (2026-12-10)
+
+`I002A_R2_REQUEST_CHANGES`. The R2 candidate remains isolated. The same-ID Claim transaction checks canonical custody, but its postcommit cache publication can overwrite a cached ID that has observably changed or disappeared while the transaction was pending. The existing Settings old-ID Claim refuses before target reads or writes. See `Codex/TPOS-MP1-CAND-I-002A-R2-FINAL-BOUNDED-CORRECTION-CODEX-REPORT.md`.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4 and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`.
+
+## Historical MP1 disposition ? Candidate I-002A-R1 review complete (2026-12-10)
 
 `I002A_R1_REQUEST_CHANGES`. The independent review verified the original delta, the N pair and the isolated R1 changes. The candidate remains isolated pending ChatGPT's assessment of how to preserve the provenance of orphan identity data during boot and import. The Owner-approved first-provision and Claim limits are recorded in [Decisions](../DECISIONS.md). See `Codex/TPOS-MP1-CAND-I-002A-R1-FOCUSED-CORRECTION-CODEX-REPORT.md` for the A1?A4 findings and [Progress](../PROGRESS.md) for test evidence.
 

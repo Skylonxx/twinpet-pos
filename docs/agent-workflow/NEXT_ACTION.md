@@ -1,6 +1,12 @@
 # Next Action
 
-## Current MP1 next action ? Route the R1 evidence-preservation blocker to ChatGPT (2026-12-10)
+## Current MP1 next action — Route the final R2 blocker to ChatGPT (2026-12-10)
+
+**ChatGPT reassesses the overall approach and the same-ID Claim cache publication before any further work.** After the durable refresh, the helper can overwrite a visibly changed or missing cached ID and make the later registry check see the old ID again. See `Codex/TPOS-MP1-CAND-I-002A-R2-FINAL-BOUNDED-CORRECTION-CODEX-REPORT.md`. There is no automatic R3 and the Owner has no testing steps.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4 and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. Earlier next actions below are historical.
+
+## Historical MP1 next action ? Route the R1 evidence-preservation blocker to ChatGPT (2026-12-10)
 
 **ChatGPT assesses a bounded way to preserve an orphan counter or label during boot restore without attaching it to the restored device ID.** Native boot currently writes the canonical ID into a cache that still holds an orphan counter. Later readers can then treat the counter as belonging to that ID. The independent report also records the other findings to keep open. See `Codex/TPOS-MP1-CAND-I-002A-R1-FOCUSED-CORRECTION-CODEX-REPORT.md`. The Owner has no testing steps.
 

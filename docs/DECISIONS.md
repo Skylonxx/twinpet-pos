@@ -1,5 +1,12 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-12-10 — Owner-approved I-002A-R2 policy and final bounded review
+
+- The Owner answered **“อนุมัติ”** to one final bounded R2 correction, one independent review and planning reconciliation. The Owner permitted use of the existing startup failure when cache restore would attach orphan evidence to an ID or overwrite it. The cache and durable records must remain intact on that refusal. This authority covered A1 key presence, A2 orphan preservation and A4 post-await writes.
+- The R1 identity-only empty-store policy still permits a **new** random ID and atomic zero for fully readable, genuinely trace-free stores. Complete historical loss can look identical to a clean installation. Claim remains limited to verified current canonical custody with an intact watermark and live context. Unknown old custody, missing watermarks and reassignment remain outside the approved policy.
+- Codex returned `I002A_R2_REQUEST_CHANGES`. The same-ID Claim cache publication can replace an observably changed or missing cached ID after the durable refresh. Its later registry guard can then see the ID that the stale continuation just wrote. The actual Settings old-ID Claim still refuses. The earlier `I002A_REQUEST_CHANGES` and `I002A_R1_REQUEST_CHANGES` and their evidence remain historical. See `Codex/TPOS-MP1-CAND-I-002A-R2-FINAL-BOUNDED-CORRECTION-CODEX-REPORT.md` and [Progress](PROGRESS.md).
+- `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4 and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. The next step is ChatGPT assessment of the overall approach and the remaining blocker. No automatic R3 or Owner testing was authorized. See [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-10 ? Owner-approved I-002A-R1 policy and independent review disposition
 
 - The Owner replied **?????????** to the R1 proposal. This authorized the isolated A1?A4 correction, independent review and this planning reconciliation. The decision superseded the I-002A hold for this correction only.

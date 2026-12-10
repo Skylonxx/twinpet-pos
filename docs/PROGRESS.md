@@ -1,5 +1,12 @@
 # Twinpet POS — Progress / Evidence Register (MP0 DRAFT)
 
+## 2026-12-10 — Candidate I-002A-R2 final bounded independent review complete
+
+- `I002A_R2_REQUEST_CHANGES`. Codex verified the detached baseline, accepted N pair, original and R1 evidence inventories, and the four-file R2 increment. Two production and two test files changed within the allowlists. All other candidate paths match R1.
+- The retained R2 run passed 250/250 across exactly the two allowed files and the TypeScript check exited 0. Counts are separate from the 383/385 baseline with two failures, I-002A 491/491, and R1 278/278. Prior test scope deviations remain on record. Codex read the saved assertions and ran no tests. Real native issuance remains `NOT_RUN`.
+- The same-transaction IndexedDB presence checks cover stored undefined values. The saved boot fixtures verify preservation of orphan evidence already present at preflight and recovery of wholly empty caches. Source review found that restore can use cache evidence captured before the durable read. Reconcile and the registry helper now recheck context after their awaits. The same-ID Claim cache write still overwrites a changed or missing cached ID before later registration can compare it. See `Codex/TPOS-MP1-CAND-I-002A-R2-FINAL-BOUNDED-CORRECTION-CODEX-REPORT.md`.
+- `ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4 and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. See [Next Action](agent-workflow/NEXT_ACTION.md).
+
 ## 2026-12-10 ? Candidate I-002A-R1 independent focused review complete
 
 - `I002A_R1_REQUEST_CHANGES`. Codex independently rehashed both accepted N inputs, reconstructed the original six-file delta and the seven-file R1 increment, and verified the final four production and four test files against baseline plus the N pair. The candidate remains isolated.

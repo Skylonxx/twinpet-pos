@@ -1,6 +1,12 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff ? Candidate I-002A-R1 requests changes (2026-12-10)
+## Current MP1 handoff — Candidate I-002A-R2 requests changes (2026-12-10)
+
+MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. The Owner’s **“อนุมัติ”** covered the bounded correction and independent review under the policy in [Decisions](../DECISIONS.md). Codex returned `I002A_R2_REQUEST_CHANGES`. [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md) record the handoff.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 remains `NOT_PASS`. F-01/F-02, I3/I4 and server exactly-once settlement remain `OPEN`. I-002B, MP1.3, MP2 and MP3 are `NOT AUTHORIZED`. Offline First, Gate-OFF and native Policy A / RISK-008 stay in force. Guardian and the Remote Launcher remain on HOLD. N-004 remains `N004_STARTUP_RESTART_ACCEPTED_WITH_NOTES` in its original scope. Full-host/native offline certification remains `NOT_RUN`. Earlier handoffs below are historical.
+
+## Historical MP1 handoff ? Candidate I-002A-R1 requests changes (2026-12-10)
 
 MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. The Owner's **?????????** covered one isolated A1?A4 correction and independent review, including the limited empty-store policy and Claim restriction in [Decisions](../DECISIONS.md). Codex returned `I002A_R1_REQUEST_CHANGES`. [Progress](../PROGRESS.md) and [Next Action](NEXT_ACTION.md) record the handoff.
 
