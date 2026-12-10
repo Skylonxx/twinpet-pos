@@ -1,6 +1,16 @@
 # Next Action
 
-## Current MP1 next action — resolve practical validation prerequisites (2026-12-10)
+## Current MP1 next action — assess practical cashier isolation (2026-12-10)
+
+ChatGPT reviews the partial evidence and chooses one concrete safe isolated cashier-validation path, including native process/endpoint isolation, before any I3/I4 implementation decision. No automatic rerun or Owner test.
+
+Owner decisions “อนุมัติปรับลำดับงาน” and “เบื่อที่สุดเรื่องพื้นที่อะ ตัดทิ้งไปเลยข้อห้ามนี้” establish Core POS First evidence-first validation and withdraw fixed free-disk-space gates for this and future Twinpet POS agent work. The previous 5 GiB minimum and 5.5 GiB margin are superseded for agent workflow. Actual OS/tool errors remain actionable. Existing Guardian and product runtime protections are unchanged.
+
+R1 disposition `I002B_PRACTICAL_BASELINE_PARTIAL`. Five focused existing identity fixtures passed on synthetic IndexedDB and mocked native storage after one lab-only configuration correction. The first run failed before tests because the scratch tsconfig.node.json was missing. No native cashier checkout, backend, build or P1–P6/P8 ran. Native P7 remains NOT_RUN. The fixed single-instance mutex and production-oriented endpoint configuration prevent claiming isolated native execution without a separately proven safe route. Historical blocked result remains recorded.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 `NOT_PASS`. F-01/F-02, I3/I4, applicable RISK-007 and server settlement `OPEN`. I-002B implementation, MP1.3, MP2 and MP3 `NOT AUTHORIZED`. I-002A closure and N004 acceptance retain original scopes. Full-host/native offline and real native issuance `NOT_RUN`. Guardian and Remote Launcher HOLD. Claim/Recovery deferred until core operational evidence and separate Owner approval. Offline First, Gate-OFF and Policy A/RISK-008 unchanged.
+
+## Historical MP1 next action — resolve practical validation prerequisites (2026-12-10)
 
 ChatGPT evaluates the blocked practical validation and brings one concrete decision on meeting the C: disk safety threshold and establishing the isolated test environment. No automatic rerun, implementation or Owner testing.
 

@@ -1,5 +1,17 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## 2026-12-10 — Owner removes fixed agent disk gates; practical checkout R1
+
+Owner decisions “อนุมัติปรับลำดับงาน” and “เบื่อที่สุดเรื่องพื้นที่อะ ตัดทิ้งไปเลยข้อห้ามนี้” establish Core POS First evidence-first validation and withdraw fixed free-disk-space gates for this and future Twinpet POS agent work. The previous 5 GiB minimum and 5.5 GiB margin are superseded for agent workflow. Actual OS/tool errors remain actionable. Existing Guardian and product runtime protections are unchanged.
+
+R1 disposition `I002B_PRACTICAL_BASELINE_PARTIAL`. Five focused existing identity fixtures passed on synthetic IndexedDB and mocked native storage after one lab-only configuration correction. The first run failed before tests because the scratch tsconfig.node.json was missing. No native cashier checkout, backend, build or P1–P6/P8 ran. Native P7 remains NOT_RUN. The fixed single-instance mutex and production-oriented endpoint configuration prevent claiming isolated native execution without a separately proven safe route. Historical blocked result remains recorded.
+
+ChatGPT reviews the partial evidence and chooses one concrete safe isolated cashier-validation path, including native process/endpoint isolation, before any I3/I4 implementation decision. No automatic rerun or Owner test.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 `NOT_PASS`. F-01/F-02, I3/I4, applicable RISK-007 and server settlement `OPEN`. I-002B implementation, MP1.3, MP2 and MP3 `NOT AUTHORIZED`. I-002A closure and N004 acceptance retain original scopes. Full-host/native offline and real native issuance `NOT_RUN`. Guardian and Remote Launcher HOLD. Claim/Recovery deferred until core operational evidence and separate Owner approval. Offline First, Gate-OFF and Policy A/RISK-008 unchanged.
+
+Report `Codex/TPOS-MP1-CAND-I-002B-PRACTICAL-CHECKOUT-BASELINE-VALIDATION-R1-CODEX-REPORT.md`.
+
 ## 2026-12-10 — Owner-approved practical checkout baseline sequencing
 
 Owner decision “อนุมัติปรับลำดับงาน” authorizes an evidence-first practical I-002B baseline before any implementation decision. Disposition `I002B_PRACTICAL_BASELINE_BLOCKED`. C: free was 5,858,394,112 bytes, below the 5.5 GiB stop threshold of 5,905,580,032 bytes. A matching isolated test build and proven isolated runtime/backend were not established. P1–P8 and real native checkout were NOT_RUN. No sales or defects were observed. Existing I3/I4 source findings remain open.
