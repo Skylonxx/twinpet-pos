@@ -1,6 +1,14 @@
 # Next Action
 
-## Current MP1 next action — assess practical cashier isolation (2026-12-10)
+## MP1 I-002B practical validation R2 — blocked (2026-12-10)
+
+Owner explicitly approved “อนุมัติ” for Web First & Native Lab with bounded scratch-only isolation wiring. Verdict `I002B_R2_BLOCKED`: zero actual Web sales and zero Native sales. No emulator, cashier, seed, build or app was launched. The existing local emulator cache and browser were found, but independent fail-closed process/worker egress containment was not established; native profile, data root and routing isolation were also not demonstrated. Functions dependencies/compiled entry were absent in the candidate. This is a setup limitation, not an observed checkout defect. P1–P8 are NOT_RUN for Web and Native; R1 synthetic 5/5 remains historical only. See the R2 Codex report and preserved R2 evidence for precise limits and procedure.
+
+ChatGPT should choose one concrete way to supply and prove a process-scoped local-only containment boundary covering browser, backend workers and native runtime before checkout execution; resolve the Functions dependency closure using existing approved tools. No automatic successor, Owner manual test, implementation or release is authorized. I3 final native scope fence and I4 custody/retry remain OPEN; source-confirmed early success before journal custody is not a reproduced incident. Legacy known-ID/missing-trusted-watermark refusal remains an upgrade constraint, including never-sold terminals. Retention remains unapproved.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`; M1 `NOT_PASS`; F-01/F-02, I3/I4, applicable RISK-007 and server exactly-once settlement OPEN. I-002B implementation, MP1.3, MP2 and MP3 NOT AUTHORIZED. I-002A closure and N004 original scoped acceptance unchanged. Claim/Recovery deferred, Guardian/Remote Launcher HOLD, Offline First, Gate-OFF, Policy A/RISK-008 unchanged. Full-host/native offline certification and actual native issuance NOT_RUN. Fixed agent disk-space gates remain withdrawn; runtime protections unchanged.
+
+## Historical MP1 next action — assess practical cashier isolation (2026-12-10)
 
 ChatGPT reviews the partial evidence and chooses one concrete safe isolated cashier-validation path, including native process/endpoint isolation, before any I3/I4 implementation decision. No automatic rerun or Owner test.
 
