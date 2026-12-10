@@ -1,6 +1,14 @@
 # Next Action
 
-## MP1 I-002B practical validation R2 — blocked (2026-12-10)
+## MP1 I-002B existing UAT GUI checkout — partial (2026-12-10)
+
+Owner decisions: “ไม่ต้องแยกสภาพแวดล้อมหรอก อันนี้มันก็โปรแกรมทดสอบยังใช้ไม่ได้จริง” and “ใช่เอาแบบนี้แล้วก็ใส่รหัสเองไปเลยนะเพราะว่ามันเป็นโปรแกรมทดสอบถึงเวลาใช้จริงก็ต้องล้างใหม่รีเซ็ตอยู่ดี”. Existing UAT, agent-operated GUI and synthetic login are authorized; no new emulator, isolated environment or fixed disk gate is required. A future release reset is not performed or authorized now. The historical R2 BLOCKED result remains unchanged.
+
+Verdict `I002B_UAT_GUI_BASELINE_PARTIAL`. One Web synthetic cash sale on twinpet-pos-uat / pos-db, bill RCP-261210-07RC1YQ8-0001, settled in the UAT backend with one canonical order, payment, item and stock movement. The client still showed the same bill pending after a normal tab restart. Existing synthetic shift had expected drawer 1,040 THB, but close failed with Firestore permission-denied and remains open. Receipt print action returned an error; receipt details were visible. Native, offline, reconnect and migration proofs were not obtained. See the Codex Existing UAT GUI report for exact scope and evidence. This observation does not certify full-host offline or exactly-once settlement.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`; M1 `NOT_PASS`; F-01/F-02, I3/I4, applicable RISK-007 and server exactly-once settlement OPEN. I-002B implementation, MP1.3, MP2 and MP3 NOT AUTHORIZED. I-002A and N004 original scoped verdicts unchanged. Guardian/Remote Launcher HOLD; Claim/Recovery deferred; Offline First, Gate-OFF and Policy A/RISK-008 unchanged. Next action: ChatGPT evaluates the observed pending-state, shift-close and receipt issues and necessary changes. No automatic implementation or Owner manual test.
+
+## Historical MP1 I-002B practical validation R2 — blocked (2026-12-10)
 
 Owner explicitly approved “อนุมัติ” for Web First & Native Lab with bounded scratch-only isolation wiring. Verdict `I002B_R2_BLOCKED`: zero actual Web sales and zero Native sales. No emulator, cashier, seed, build or app was launched. The existing local emulator cache and browser were found, but independent fail-closed process/worker egress containment was not established; native profile, data root and routing isolation were also not demonstrated. Functions dependencies/compiled entry were absent in the candidate. This is a setup limitation, not an observed checkout defect. P1–P8 are NOT_RUN for Web and Native; R1 synthetic 5/5 remains historical only. See the R2 Codex report and preserved R2 evidence for precise limits and procedure.
 
