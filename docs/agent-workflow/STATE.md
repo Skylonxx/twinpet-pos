@@ -1,6 +1,14 @@
 # Agent Workflow -- State Board
 
-## Current MP1 handoff — I-002B design complete (2026-12-10)
+## Current MP1 handoff — practical checkout validation blocked (2026-12-10)
+
+Owner decision “อนุมัติปรับลำดับงาน” authorizes an evidence-first practical I-002B baseline before any implementation decision. Disposition `I002B_PRACTICAL_BASELINE_BLOCKED`. C: free was 5,858,394,112 bytes, below the 5.5 GiB stop threshold of 5,905,580,032 bytes. A matching isolated test build and proven isolated runtime/backend were not established. P1–P8 and real native checkout were NOT_RUN. No sales or defects were observed. Existing I3/I4 source findings remain open.
+
+ChatGPT evaluates the blocked practical validation and brings one concrete decision on meeting the C: disk safety threshold and establishing the isolated test environment. No automatic rerun, implementation or Owner testing.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 `NOT_PASS`. F-01/F-02, I3/I4, applicable RISK-007 and server exactly-once settlement `OPEN`. I-002B implementation, MP1.3, MP2 and MP3 `NOT AUTHORIZED`. I-002A closure and N004 original acceptance retain their scopes. Full-host/native offline and real issuance `NOT_RUN`. Guardian and Remote Launcher HOLD. Claim/Recovery deferred until core operational evidence and separate Owner approval. Offline First, Gate-OFF and Policy A/RISK-008 unchanged.
+
+## Historical MP1 handoff — I-002B design complete (2026-12-10)
 
 MP1 remains **Preserve / Integrate known-good UAT**. The live gate remains `POST_SEC001_NEXT_PHASE_SELECTION_ADJUDICATION` and `SEC001_OVERALL_STATUS=CLOSED`. The Owner answered **“อนุมัติ”** on 2026-12-10 for one Core POS First I-002B design-only assessment and planning reconciliation. Codex returned `I002B_MINIMUM_DESIGN_READY_FOR_OWNER_DECISION`.
 

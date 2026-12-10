@@ -1,5 +1,15 @@
 # Twinpet POS — Progress / Evidence Register (MP0 DRAFT)
 
+## 2026-12-10 — Practical checkout baseline blocked at preflight
+
+Owner decision “อนุมัติปรับลำดับงาน” authorizes an evidence-first practical I-002B baseline before any implementation decision. Disposition `I002B_PRACTICAL_BASELINE_BLOCKED`. C: free was 5,858,394,112 bytes, below the 5.5 GiB stop threshold of 5,905,580,032 bytes. A matching isolated test build and proven isolated runtime/backend were not established. P1–P8 and real native checkout were NOT_RUN. No sales or defects were observed. Existing I3/I4 source findings remain open.
+
+Closure candidate inventory and evidence hashes were verified. No app, backend, seed, build, checkout or tests ran. Earlier 249/249 synthetic tests and R2 failure remain historical. Evidence lives under `D:/Twinpet-POS/TPOS-MP1-CAND-I-002B-Practical-Checkout-Baseline/evidence/`.
+
+ChatGPT evaluates the blocked practical validation and brings one concrete decision on meeting the C: disk safety threshold and establishing the isolated test environment. No automatic rerun, implementation or Owner testing.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`. M1 `NOT_PASS`. F-01/F-02, I3/I4, applicable RISK-007 and server exactly-once settlement `OPEN`. I-002B implementation, MP1.3, MP2 and MP3 `NOT AUTHORIZED`. I-002A closure and N004 original acceptance retain their scopes. Full-host/native offline and real issuance `NOT_RUN`. Guardian and Remote Launcher HOLD. Claim/Recovery deferred until core operational evidence and separate Owner approval. Offline First, Gate-OFF and Policy A/RISK-008 unchanged.
+
 ## 2026-12-10 — I-002B minimum checkout safety design assessment complete
 
 `I002B_MINIMUM_DESIGN_READY_FOR_OWNER_DECISION`. Codex verified the isolated I-002A source and preserved evidence. Current checkout can report local acceptance ahead of the optional redacted journal write. The native transaction enforces WebView ownership at COMMIT and carries no current cashier scope.
