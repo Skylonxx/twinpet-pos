@@ -1,5 +1,27 @@
 # Twinpet POS — Progress / Evidence Register (MP0 DRAFT)
 
+## MP1 I-002B shift integrity + receipt deploy R1 — partial, pending Codex (2026-12-11)
+
+Owner decision (verbatim): "อนุมัติรูปแบบกะแยกตามเครื่องและลิ้นชัก พร้อมแก้ Shift Integrity, Deploy getOrderReceipt เฉพาะ UAT หลังตรวจสิทธิ์, แก้ Sync starvation และ Build แล้วให้ Codex ทดสอบ GUI ซ้ำ".
+
+Claude verdict PARTIAL (ready for Codex review). Worktree D:\Twinpet-POS\TPOS-MP1-CAND-I-002B-Shift-Integrity-Receipt-R1\work at f034301c46dd9e08190f869cc85dbb140ac28a3c. The input was reproduced byte-for-byte: closure 10/10, patch 730e0f6f… 15/15, 0 differences. The R1 delta is 12 modified + 3 added files (delta diff 8fa9fa46…b952; cumulative 8b206a17…dcf1). Not committed or pushed.
+
+- **A, device/drawer shift.** A shift is restored or used only when this device's own open-intent journal owns it. Foreign or legacy open shifts are never adopted and are reported in a non-blocking notice. An unreadable journal or unknown device fails closed.
+  - Real UAT GUI: device A 1,000 + 40 ⇒ 1,040 and device B 500 + 40 ⇒ 540. Distinct shifts and devices; variance 0 on both; server records match.
+  - B never adopted A. A full browser restart restored A's own shift without a duplicate.
+  - Historic shift hA2AERwYLSXpr426lxXP was preserved unchanged.
+  - Server-side device enforcement is NOT claimed: closeShiftAuthoritative/Rules are unchanged and request deviceId is unauthenticated.
+- **B, getOrderReceipt.** Security review passed; 93/93 tests. Only `functions:getOrderReceipt` was deployed, to twinpet-pos-uat (asia-southeast1, revision getorderreceipt-00001-xoq).
+  - The other 19 functions and the pos-db Rules release are unchanged.
+  - Unauthenticated calls return 401.
+  - GUI reprint: AUTHORITATIVE data equals the initial preview. The printout is BLOCKED_UAT_FIXTURE because UAT has no settings/{branchId} document; none was created.
+- **C, sync starvation.** Durable per-branch settlement cursor; ≤50 checks per pass. The old pass never reaches entry #51; the new pass settles all resolvable entries across boots.
+- **D, build and tests.** Real-git `npm run build` exit 0 (buildId 8815fdc5…, buildHash 6f949d8a…); tsc 0; focused 251/251. The full-src run has 81 failures, identical to an exact input baseline (0 new).
+
+Open: R-A1 legacy open shifts need a manager close; R-A2 server device trust gap; R-B1 UAT receipt settings fixture; offline GUI and physical print NOT_RUN. Report: `TPOS-MP1-CAND-I-002B-SHIFT-INTEGRITY-RECEIPT-R1-CLAUDE-REPORT.md`.
+
+`ACTIVE_IMPLEMENTATION_PACKET=NONE`; M1 `NOT_PASS`; F-01/F-02, I3/I4, applicable RISK-007 and generic server exactly-once settlement OPEN; MP1.3, MP2 and MP3 NOT AUTHORIZED. Offline First and Policy A/RISK-008 are unchanged; no production action; no other deploy. Next: independent Codex review and GUI retest. No Owner manual test.
+
 ## MP1 I-002B independent GUI defect retest ? partial (2026-12-10)
 
 Owner approval ????????? covers the three observed defects and independent synthetic UAT. Codex verdict `I002B_GUI_DEFECT_FIX_PARTIAL_OR_BLOCKED`: original receipt 07RC1YQ8-1 became confirmed in retained profile and remained so after tab reopening, without retry; one new GUI cash sale Z4PFTCQ2-1 settled with one order, payment, item and stock movement and stock 4 ? 3. Fresh one-sale shift closed with correct 1,040 THB drawer and zero variance; the earlier multi-device shift recorded 80 THB net cash sales instead of the server-observed 240 THB, a material limitation requiring decision. Initial receipt print produced a correct browser preview; physical printing NOT_RUN. History receipt reprint remains BLOCKED_DEPLOYMENT (getOrderReceipt absent / HTTP 404 in Claude evidence; independent GUI error). No deployment. Focused 207/207 tests passed; independent build failed before compilation because copied work lacks Git metadata, and prebuild generated ignored config artifacts as disclosed in Codex report. Full hunk/security review remains incomplete. See `TPOS-MP1-CAND-I-002B-GUI-UAT-OBSERVED-DEFECT-FIX-CODEX-REPORT.md` for exact evidence and limits.
