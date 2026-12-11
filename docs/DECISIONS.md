@@ -1,5 +1,17 @@
 # Twinpet POS — Decision Log (MP0 DRAFT)
 
+## I-002B R1 independent Codex review — REQUEST_CHANGES (2026-12-11)
+
+Owner decision: "อนุมัติรูปแบบกะแยกตามเครื่องและลิ้นชัก พร้อมแก้ Shift Integrity, Deploy getOrderReceipt เฉพาะ UAT หลังตรวจสิทธิ์, แก้ Sync starvation และ Build แล้วให้ Codex ทดสอบ GUI ซ้ำ"
+
+- A PARTIAL: live built Web GUI showed the foreign-shift warning without adopting the prior shift. Independent two-device cash-sale/close/restart and negative tests NOT_RUN. Server device ownership and authoritative totals remain BLOCKED_DEPLOYMENT. Read-only UAT confirmed the developer's two closed shifts and the historic 80 versus 240 discrepancy.
+- B FAIL/PARTIAL: UAT receipt function revision verified and unauthenticated request returned 401. Source and a synthetic core probe show missing-order REFUSED responses can carry orphan items/payments without branch authorization; security review not passed. UAT settings are missing, so history print preview is blocked. Authenticated wrong-branch/stale probes and independent print preview NOT_RUN.
+- C PARTIAL: independently reran 251 focused tests, including fake-indexeddb starvation regressions; real new-sale/reopen and retained-profile confirmation NOT_RUN. No general exactly-once claim.
+- D PARTIAL: real Web build and app/functions tsc passed with original configuration backed up and unchanged; built Web login/POS smoke observed. Full review, patch inventory verification and remaining UAT are incomplete.
+- ACTIVE_IMPLEMENTATION_PACKET=NONE. M1 NOT_PASS; MP1.3/MP2/MP3 not authorized; I3/I4, F01/F02, RISK007 and generic settlement open; Guardian/Remote Launcher HOLD; Claim/Recovery deferred; Offline First, Policy A/RISK008 unchanged. No production gate change.
+- Next action: return to ChatGPT for a decision on the orphan-receipt security gap, safe UAT receipt/stock fixtures, and completion of independent GUI/security testing. No automatic successor.
+
+
 ## MP1 I-002B shift integrity + receipt deploy R1 — partial, pending Codex (2026-12-11)
 
 Owner decision (verbatim): "อนุมัติรูปแบบกะแยกตามเครื่องและลิ้นชัก พร้อมแก้ Shift Integrity, Deploy getOrderReceipt เฉพาะ UAT หลังตรวจสิทธิ์, แก้ Sync starvation และ Build แล้วให้ Codex ทดสอบ GUI ซ้ำ".
